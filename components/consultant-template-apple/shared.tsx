@@ -8,7 +8,7 @@ import type { ContentStatus, SectionMeta } from "@/lib/consultant-template/types
 // PREVIEW MODE CONTEXT
 // =====================================
 
-export const PreviewContext = createContext({ showNotes: true });
+export const PreviewContext = createContext({ showNotes: false });
 
 export function usePreviewMode() {
   return useContext(PreviewContext);
