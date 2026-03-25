@@ -1,0 +1,23 @@
+/* Nopic template base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Clean scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d4;
+  border-radius: 3px;
+}
+
+::selection {
+  background-color: #1a1a1a;
+  color: white;
+}

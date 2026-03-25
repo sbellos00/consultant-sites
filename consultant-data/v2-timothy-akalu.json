@@ -1,0 +1,362 @@
+{
+  "site_config": {
+    "theme": {
+      "accentColor": "#16a34a",
+      "fonts": {
+        "serif": "Crimson Pro",
+        "sans": "Plus Jakarta Sans"
+      },
+      "_meta": "Green for landscaping/growth. Warm and approachable pairing matches his community-focused, service-oriented brand."
+    },
+    "consultant": {
+      "name": "Timothy Akalu",
+      "role": "Principal Broker & Digital Marketing Director",
+      "tagline": "Connecting property owners with trusted landscaping professionals and helping small businesses grow through digital marketing.",
+      "email": "landscapingbrokers@gmail.com",
+      "location": "Kitchener, Ontario, Canada",
+      "linkedin": "https://www.linkedin.com/in/timothyakalu/",
+      "calendly": "",
+      "_meta": "Email from Landscaping Brokers profile. Calendly needs client input."
+    },
+    "hero": {
+      "headline": "{accent}Growth and visibility{/accent} for local businesses",
+      "subtext": "I run a landscaping brokerage and digital marketing agency that helps small businesses compete, connect with customers, and grow their operations.",
+      "ctaText": "Get in Touch",
+      "stats": [
+        {
+          "value": 15,
+          "prefix": "",
+          "suffix": "+",
+          "label": "Years in Sales & Marketing",
+          "isPlaceholder": false
+        },
+        {
+          "value": 1000,
+          "prefix": "",
+          "suffix": "+",
+          "label": "Hours in Training Development",
+          "isPlaceholder": false
+        }
+      ],
+      "credibilityBar": {
+        "logos": ["Landscaping Brokers", "Lotus's Friends Christian Senior Care", "GallantMEDIA", "Ford Motor Company", "Petro Canada", "Sun Life Financial", "Desjardins Insurance", "The Cheesecake Factory"],
+        "affiliations": ["Bilingual (English/French)", "Sales Training Curriculum Author", "Community Service Leader"],
+        "isPlaceholder": false
+      },
+      "headshot": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310753/consultants/timothy-akalu.png",
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Headline positions him broadly as a local business growth partner. [What]=Growth and visibility, [Who]=local businesses. His career combines landscaping brokerage, digital marketing, sales training, and senior care. The 15+ years spans his self-employment career from 2009.",
+        "alternatives": [
+          "Lead with landscaping: '{accent}Trusted landscaping{/accent} for property owners'",
+          "Lead with marketing: '{accent}Digital marketing{/accent} for small businesses'"
+        ],
+        "ask": "Is this site for Landscaping Brokers specifically, or for your broader consulting and marketing services?"
+      }
+    },
+    "painPoints": {
+      "label": "The Gap",
+      "headline": "When your business is invisible online",
+      "description": "You do great work. But if customers cannot find you, your reputation stays local and your growth stalls.",
+      "painPoints": [
+        {
+          "label": "No Online Presence",
+          "text": "Your business runs on word of mouth, but that only gets you so far. You need a digital presence that brings customers to you instead of the other way around.",
+          "iconKeyword": "eye"
+        },
+        {
+          "label": "Marketing Without Direction",
+          "text": "You have tried social media, maybe even a website, but nothing is working because there is no strategy behind it. You are spending time and money with no return.",
+          "iconKeyword": "target"
+        },
+        {
+          "label": "Estimating and Quoting Chaos",
+          "text": "Every project starts with a back-and-forth on pricing. You need a streamlined process that gets accurate quotes to customers quickly so you can close faster.",
+          "iconKeyword": "clock"
+        },
+        {
+          "label": "No Time to Market",
+          "text": "You are so busy doing the work that you have no bandwidth for sales and marketing. Your business grows only when you have time to hustle, which is never enough.",
+          "iconKeyword": "chart"
+        }
+      ],
+      "bridge": "You do not need to figure this out alone. You need a partner who understands small business from the inside and can handle the marketing so you can focus on the work.",
+      "quote": "If you need my help, I'm here when you need me.",
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Pain points target his ideal clients: small businesses (especially trades) that need digital marketing and operational support.",
+        "alternatives": [
+          "More landscaping-specific: focus on seasonal cash flow, crew management, property estimation",
+          "More senior care: focus on companion services, aging in place, community support"
+        ],
+        "ask": "Is the website primarily for landscaping clients, digital marketing clients, or both?"
+      }
+    },
+    "qualifiers": {
+      "label": "Who I Work With",
+      "headline": "This might be a fit if...",
+      "description": "I work with small businesses and trades professionals in the Kitchener-Waterloo region and beyond.",
+      "items": [
+        "You are a landscaping or trades business that needs more customers and better visibility",
+        "You want to outsource your social media and content creation to someone who gets small business",
+        "You are a property owner looking for competitive quotes from trusted landscaping professionals",
+        "You need a sales and marketing training program tailored to your small business",
+        "You value community, faith, and doing business with integrity",
+        "You are a senior looking for friendly, faith-based support services to help you stay independent"
+      ],
+      "status": "inferred",
+      "_meta": "Covers his three business lines: landscaping brokerage, digital marketing agency, and senior care."
+    },
+    "bio": {
+      "label": "About",
+      "headline": "Timothy Akalu",
+      "careerPrimary": [
+        {
+          "period": "2026-Present",
+          "role": "Principal Broker",
+          "company": "Landscaping Brokers"
+        },
+        {
+          "period": "2026-Present",
+          "role": "Digital Marketing Director",
+          "company": "Marketing Agency"
+        },
+        {
+          "period": "2023-Present",
+          "role": "Friendship Coordinator",
+          "company": "Lotus's Friends Christian Senior Care"
+        }
+      ],
+      "careerEarlier": [
+        {
+          "period": "2017-Present",
+          "role": "Independent Sales & Marketing Teacher",
+          "company": "Independent Consultant"
+        },
+        {
+          "period": "2009-2019",
+          "role": "Business Development Executive",
+          "company": "Self-employed"
+        }
+      ],
+      "credentials": [
+        {
+          "type": "Certificate",
+          "detail": "Self-Employment Program, S.U.C.C.E.S.S. (Business and Economic Development)"
+        },
+        {
+          "type": "Expertise",
+          "detail": "Bilingual English/French, Sales Training Curriculum Development"
+        }
+      ],
+      "narrativeParagraphs": [
+        "Timothy Akalu is a principal broker, digital marketing director, and sales trainer based in Kitchener, Ontario. He runs Landscaping Brokers, a combined digital marketing agency and skilled trade brokerage that connects property owners with competing landscaping professionals for any project. On the agency side, his team manages social media accounts and provides content creation for small business clients.",
+        "Timothy began his career in corporate call centre environments supporting Fortune 500 companies including Ford Motor Company, Petro Canada, and Industrial Alliance. He transitioned to self-employment and built a first-to-market field service telesales company. He invested over 1,000 hours developing a proprietary sales training curriculum that has been taught at multiple municipalities and to business students across southwest Ontario.",
+        "Beyond business, Timothy runs Lotus's Friends Christian Senior Care, a faith-based friendly visitor service for seniors 65+ who wish to remain in their homes independently. His work is guided by a commitment to community, faith, and service. He has achieved his success without any family or financial backing, building his career through dedication, communication skills, and a genuine desire to help others."
+      ],
+      "highlights": [
+        {
+          "value": "15+",
+          "label": "Years in Business",
+          "context": "Sales, marketing, and small business development"
+        },
+        {
+          "value": "1000+",
+          "label": "Hours Invested",
+          "context": "In sales training research and curriculum development"
+        }
+      ],
+      "photo": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310753/consultants/timothy-akalu.png",
+      "status": "ready",
+      "_meta": "Profile spans multiple businesses. The biggest challenge is coherence: landscaping brokerage, digital marketing, sales training, and senior care are very different offerings."
+    },
+    "services": {
+      "label": "How We Work Together",
+      "headline": "Landscaping, marketing, and business growth for the local market",
+      "tagline": "From property estimates to digital marketing, we help small businesses and property owners get what they need.",
+      "packages": [
+        {
+          "name": "Landscaping Brokerage",
+          "outcome": "Get competitive quotes from trusted landscaping professionals without the runaround",
+          "timeline": "Per project",
+          "description": "We handle residential and commercial property estimations for our group of landscaping clients who compete for your business. Snow removal, property maintenance, lawn care, gardening, and hardscape projects.",
+          "deliverables": [
+            "Property assessment and project scoping",
+            "Competitive quotes from vetted professionals",
+            "Project coordination and oversight",
+            "Quality assurance"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "Digital Marketing Services",
+          "outcome": "A consistent online presence that brings customers to your business",
+          "timeline": "Ongoing",
+          "description": "Social media management, content creation, and online marketing for small businesses. Outsource your entire marketing operation or specific projects to our team.",
+          "deliverables": [
+            "Social media account management",
+            "Content creation and scheduling",
+            "Online advertising strategy",
+            "Monthly performance reporting"
+          ],
+          "highlight": false
+        },
+        {
+          "name": "Sales & Marketing Training",
+          "outcome": "A custom training program that equips your team with the sales skills to grow your business",
+          "timeline": "Program-based",
+          "description": "Custom-built sales and marketing training for small businesses and corporations. Based on 1,000+ hours of research and facilitation, with a holistic approach to productivity and workflow efficiency.",
+          "deliverables": [
+            "Custom training curriculum design",
+            "In-person or virtual facilitation",
+            "Workbook and reference materials",
+            "Follow-up coaching"
+          ],
+          "highlight": false
+        }
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Three services cover his primary business lines. Senior care (Lotus's Friends) is intentionally left out as it feels like a separate entity that may not belong on a consultant site.",
+        "alternatives": [
+          "Add senior care services",
+          "Focus exclusively on digital marketing and drop the brokerage"
+        ],
+        "ask": "Should Lotus's Friends Senior Care be on this site, or does it have its own web presence?"
+      }
+    },
+    "process": {
+      "label": "The Roadmap",
+      "headline": "From first call to results",
+      "steps": [
+        {
+          "num": "01",
+          "title": "Connect",
+          "description": "Reach out and tell us what you need. Whether it is a landscaping quote, marketing help, or sales training, we start with a simple conversation.",
+          "duration": "1 call",
+          "focus": "Discovery",
+          "output": "Understanding of your needs"
+        },
+        {
+          "num": "02",
+          "title": "Plan",
+          "description": "We put together a proposal: competitive quotes for landscaping, a marketing strategy for your business, or a training program for your team.",
+          "duration": "1 week",
+          "focus": "Strategy",
+          "output": "Clear proposal and pricing"
+        },
+        {
+          "num": "03",
+          "title": "Deliver",
+          "description": "We do the work. Whether it is coordinating landscaping crews, managing your social media, or running a training session, we execute on what we promised.",
+          "duration": "Ongoing",
+          "focus": "Execution",
+          "output": "Completed work and visible results"
+        },
+        {
+          "num": "04",
+          "title": "Grow",
+          "description": "We review results together and look for opportunities to grow your business further. Great partnerships are long-term.",
+          "duration": "Quarterly",
+          "focus": "Growth",
+          "output": "Continued improvement and expansion"
+        }
+      ],
+      "status": "inferred",
+      "_meta": "Simple, accessible process matching his community-focused approach."
+    },
+    "testimonials": {
+      "label": "What People Say",
+      "headline": "From clients and community",
+      "testimonials": [],
+      "status": "placeholder",
+      "_meta": "No testimonials in extracted data. His references from The Cheesecake Factory, Sun Life Financial, and Desjardins Insurance could be sources."
+    },
+    "caseStudies": {
+      "label": "In Practice",
+      "headline": "Selected Work",
+      "caseStudies": [],
+      "status": "placeholder",
+      "_meta": "No specific case studies available from LinkedIn data. His sales training curriculum taught at municipalities would make a good case study if details are available."
+    },
+    "personalNote": {
+      "label": "Why I Do This",
+      "headline": "A note from Timothy",
+      "paragraphs": [
+        "For over a decade I spent most of my career building other people's businesses. Now, I am doing something different: building services that benefit my community, seniors, businesses, and the families around me.",
+        "I believe that if you ask, you will receive. I built my career without any family or financial backing, through dedication, hard work, and a genuine desire to help others succeed. Whether it is helping a landscaping company find new customers, training a sales team, or visiting a senior who needs companionship, the work is the same to me.",
+        "If you need my help, I am here when you need me."
+      ],
+      "signature": "Timothy",
+      "status": "inferred",
+      "_meta": "Derived from his LinkedIn summary. Authentic, faith-driven voice. His self-made story is a genuine differentiator in his market."
+    },
+    "faq": {
+      "headline": "Common Questions",
+      "faqs": [
+        {
+          "question": "How does the landscaping brokerage work?",
+          "answer": ""
+        },
+        {
+          "question": "What kind of businesses do you provide marketing for?",
+          "answer": ""
+        },
+        {
+          "question": "Can you build a custom sales training program for my team?",
+          "answer": ""
+        },
+        {
+          "question": "What areas do you serve?",
+          "answer": ""
+        },
+        {
+          "question": "How is Landscaping Brokers different from hiring a landscaper directly?",
+          "answer": ""
+        }
+      ],
+      "status": "placeholder",
+      "_meta": "Answers need Timothy's voice."
+    },
+    "contact": {
+      "label": "Get in Touch",
+      "headlineLine1": "Ready to",
+      "headlineLine2": "grow your business?",
+      "body": "Whether you need landscaping quotes, digital marketing, or sales training, our team is ready to help.",
+      "email": "landscapingbrokers@gmail.com",
+      "calendly": "",
+      "linkedin": "https://www.linkedin.com/in/timothyakalu/",
+      "location": "Kitchener, Ontario, Canada",
+      "availability": "Serving the Kitchener-Waterloo region and surrounding areas",
+      "status": "inferred",
+      "_meta": "Email from his Landscaping Brokers profile."
+    }
+  },
+  "project_brief": {
+    "build_status": {
+      "ready": ["bio", "theme", "consultant", "contact"],
+      "needs_validation": ["hero", "painPoints", "qualifiers", "services", "process", "personalNote"],
+      "blocked": ["testimonials", "caseStudies", "faq"]
+    },
+    "critical_blockers": [
+      "No testimonials or case studies available",
+      "Positioning spans 3-4 different businesses: needs focus",
+      "FAQ answers need Timothy's voice",
+      "Needs headshot photo"
+    ],
+    "client_meeting_agenda": [
+      "Clarify primary focus: is this site for Landscaping Brokers, the marketing agency, or a personal brand?",
+      "Should Lotus's Friends Senior Care be included or kept separate?",
+      "Discuss target market: local Kitchener-Waterloo only, or broader Ontario?",
+      "Request client testimonials from sales training or marketing work",
+      "Discuss the faith-based positioning: how prominent should it be?",
+      "Collect headshot and Calendly link"
+    ]
+  },
+  "metadata": {
+    "title": "Timothy Akalu | Landscaping Broker & Digital Marketing",
+    "description": "Principal broker and digital marketing director helping local businesses grow through landscaping brokerage, digital marketing, and sales training in the Kitchener-Waterloo region.",
+    "ogImage": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310753/consultants/timothy-akalu.png",
+    "_meta": "SEO targets local market and his dual business lines."
+  }
+}

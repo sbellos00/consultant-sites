@@ -1,0 +1,289 @@
+{
+  "site_config": {
+    "theme": {
+      "accentColor": "#7c3aed",
+      "fonts": {
+        "serif": "Crimson Pro",
+        "sans": "Inter"
+      },
+      "_meta": "Purple for tech/innovation. Clean, modern pairing fits her CS and project management focus."
+    },
+    "consultant": {
+      "name": "Milka Ndubuisi",
+      "role": "Aspiring Project Manager & Tech Consultant",
+      "tagline": "Bridging the gap between developers and stakeholders to bring impactful ideas to life.",
+      "email": "",
+      "location": "United States",
+      "linkedin": "https://www.linkedin.com/in/milka-ndubuisi/",
+      "calendly": "",
+      "_meta": "Email and Calendly need client input. Currently a student at Clemson (graduating 2027). Role is aspirational, not established."
+    },
+    "hero": {
+      "headline": "{accent}Tech meets strategy{/accent} for emerging projects",
+      "subtext": "I help teams bridge the gap between technical execution and business strategy through collaborative problem-solving and project coordination.",
+      "ctaText": "Let's Connect",
+      "stats": [
+        {
+          "value": 0,
+          "prefix": "",
+          "suffix": "",
+          "label": "Consulting Clients",
+          "isPlaceholder": true
+        }
+      ],
+      "credibilityBar": {
+        "logos": ["Clemson University", "TigerSec Laboratory", "Outlier", "Mobalytics"],
+        "affiliations": ["Computer Science Student", "Cybersecurity Research Experience", "AI Training Experience"],
+        "isPlaceholder": false
+      },
+      "headshot": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310664/consultants/milka-ndubuisi.png",
+      "status": "placeholder",
+      "_meta": {
+        "rationale": "Milka is a current undergraduate student (BA Computer Science, Clemson, graduating 2027). Her experience includes student assistant work, undergraduate research, AI training, and retail. This profile does not have sufficient consulting or professional experience for a full consultant website. The JSON is generated as requested but nearly everything is placeholder or inferred from limited data.",
+        "alternatives": [
+          "Portfolio site instead: showcase projects, research, and skills",
+          "Wait until post-graduation with professional experience"
+        ],
+        "ask": "Milka is currently an undergrad at Clemson (graduating 2027). Is this intended as a future-facing portfolio site, or should we hold this one?"
+      }
+    },
+    "painPoints": {
+      "label": "The Gap",
+      "headline": "When technical and business teams are not aligned",
+      "description": "Projects stall when developers and stakeholders speak different languages.",
+      "painPoints": [
+        {
+          "label": "Miscommunication",
+          "text": "Technical teams and business stakeholders have different priorities and different vocabularies. Without someone to bridge the gap, projects lose direction.",
+          "iconKeyword": "users"
+        },
+        {
+          "label": "Scope Drift",
+          "text": "Requirements change mid-project and nobody is tracking the impact. Timelines slip, budgets expand, and the original vision gets lost.",
+          "iconKeyword": "target"
+        },
+        {
+          "label": "No Project Ownership",
+          "text": "Everyone is working hard, but nobody is coordinating the pieces. Tasks fall through the cracks because there is no single point of accountability.",
+          "iconKeyword": "clock"
+        }
+      ],
+      "bridge": "Good project management is not about bureaucracy. It is about clarity, communication, and keeping everyone aligned.",
+      "quote": "",
+      "status": "placeholder",
+      "_meta": "Generic project management pain points. Milka does not yet have specific client experience to ground these in real scenarios."
+    },
+    "qualifiers": {
+      "label": "Who I Work With",
+      "headline": "This might be a fit if...",
+      "description": "I am best suited for early-stage projects and teams that value collaboration and clear communication.",
+      "items": [
+        "You need someone who can communicate across technical and non-technical teams",
+        "You have a project that needs coordination and someone to keep it on track",
+        "You value fresh perspective and are open to working with emerging talent",
+        "You need help with technical troubleshooting or systems analysis"
+      ],
+      "status": "placeholder",
+      "_meta": "Generic qualifiers given limited professional experience."
+    },
+    "bio": {
+      "label": "About",
+      "headline": "Milka Ndubuisi",
+      "careerPrimary": [
+        {
+          "period": "2025-Present",
+          "role": "Student Assistant IV",
+          "company": "Clemson University"
+        },
+        {
+          "period": "2022-Present",
+          "role": "Independent Consultant (Technical Troubleshooting)",
+          "company": "Independent Project"
+        }
+      ],
+      "careerEarlier": [
+        {
+          "period": "2025",
+          "role": "Undergraduate Research Assistant (Cybersecurity)",
+          "company": "TigerSec Laboratory, Clemson"
+        },
+        {
+          "period": "2024-2025",
+          "role": "AI Trainer",
+          "company": "Outlier"
+        },
+        {
+          "period": "2024",
+          "role": "Remote Extern (Gaming Market Analysis)",
+          "company": "Mobalytics"
+        }
+      ],
+      "credentials": [
+        {
+          "type": "In Progress",
+          "detail": "BA Computer Science, Clemson University (Expected 2027)"
+        }
+      ],
+      "narrativeParagraphs": [
+        "Milka Ndubuisi is a computer science student at Clemson University with a strong interest in project management and the intersection of technology and business. She has experience in cross-functional collaboration, cybersecurity research, AI model training, and technical troubleshooting.",
+        "At the TigerSec Laboratory, Milka analyzed automotive system security by intercepting data between emulators and creators, using tools like Frida to bypass security measures and assess vulnerabilities. At Outlier, she trained AI models by ranking responses, crafting content, and conducting multi-modal assignments. She also completed an externship at Mobalytics, analyzing the gaming market and providing insights on player personas and revenue models.",
+        "Milka is passionate about bridging the gap between developers and stakeholders to bring impactful ideas to life. She is always learning, growing, and looking for opportunities to contribute and lead."
+      ],
+      "highlights": [],
+      "photo": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310664/consultants/milka-ndubuisi.png",
+      "status": "placeholder",
+      "_meta": "Student profile. No professional consulting metrics to highlight. Bio is accurate but reflects early-career stage."
+    },
+    "services": {
+      "label": "How We Work Together",
+      "headline": "Project coordination and technical support",
+      "tagline": "Bringing clarity and communication to technical projects.",
+      "packages": [
+        {
+          "name": "Project Coordination",
+          "outcome": "Keep your technical project on track with clear communication and organized task management",
+          "timeline": "Project-based",
+          "description": "Project coordination and stakeholder communication for small technical teams. Focused on keeping projects organized, aligned, and moving forward.",
+          "deliverables": [
+            "Project timeline and task tracking",
+            "Stakeholder communication management",
+            "Progress reporting",
+            "Risk and issue identification"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "Technical Troubleshooting",
+          "outcome": "Get your technical issues diagnosed and resolved efficiently",
+          "timeline": "Per issue",
+          "description": "Technical support and troubleshooting for personal and small business technology challenges. Operating system improvements, software configuration, and systems analysis.",
+          "deliverables": [
+            "Issue diagnosis and analysis",
+            "Solution implementation",
+            "Documentation of changes",
+            "Follow-up support"
+          ],
+          "highlight": false
+        }
+      ],
+      "status": "placeholder",
+      "_meta": "Services are aspirational based on her stated interests and limited experience. Not grounded in real client work."
+    },
+    "process": {
+      "label": "The Roadmap",
+      "headline": "From problem to solution",
+      "steps": [
+        {
+          "num": "01",
+          "title": "Understand",
+          "description": "We start by understanding the problem, the stakeholders, and what success looks like.",
+          "duration": "1 session",
+          "focus": "Discovery",
+          "output": "Clear problem definition"
+        },
+        {
+          "num": "02",
+          "title": "Plan",
+          "description": "We map out the approach, timeline, and who is responsible for what.",
+          "duration": "1 week",
+          "focus": "Planning",
+          "output": "Project plan and assignments"
+        },
+        {
+          "num": "03",
+          "title": "Execute",
+          "description": "We do the work, keeping communication open and adjusting as we learn.",
+          "duration": "Varies",
+          "focus": "Implementation",
+          "output": "Completed deliverables"
+        }
+      ],
+      "status": "placeholder",
+      "_meta": "Generic process. Needs real-world experience to make it specific."
+    },
+    "testimonials": {
+      "label": "What People Say",
+      "headline": "From collaborators",
+      "testimonials": [],
+      "status": "placeholder",
+      "_meta": "No testimonials available."
+    },
+    "caseStudies": {
+      "label": "In Practice",
+      "headline": "Selected Work",
+      "caseStudies": [],
+      "status": "placeholder",
+      "_meta": "No case studies available. TigerSec research or Mobalytics externship could be written up as portfolio pieces."
+    },
+    "personalNote": {
+      "label": "Why I Do This",
+      "headline": "A note from Milka",
+      "paragraphs": [
+        "I am driven by a simple idea: technology should serve people, and the best projects happen when technical teams and stakeholders actually understand each other. I came to this through studying computer science at Clemson, doing cybersecurity research, and training AI models. Every experience taught me the same lesson: communication is the hardest and most important skill.",
+        "I am early in my career and always looking for opportunities to learn, contribute, and lead. If you have a project that needs clear thinking and collaborative problem-solving, I would love to help."
+      ],
+      "signature": "Milka",
+      "status": "inferred",
+      "_meta": "Honest about early-career stage. Her enthusiasm is genuine."
+    },
+    "faq": {
+      "headline": "Common Questions",
+      "faqs": [
+        {
+          "question": "Are you available for full-time or contract work?",
+          "answer": ""
+        },
+        {
+          "question": "What technologies are you experienced with?",
+          "answer": ""
+        },
+        {
+          "question": "Can you work remotely?",
+          "answer": ""
+        }
+      ],
+      "status": "placeholder",
+      "_meta": "Minimal FAQ for a student profile."
+    },
+    "contact": {
+      "label": "Get in Touch",
+      "headlineLine1": "Let's",
+      "headlineLine2": "connect",
+      "body": "Whether you have a project that needs coordination or just want to connect, I am always open to a conversation.",
+      "email": "",
+      "calendly": "",
+      "linkedin": "https://www.linkedin.com/in/milka-ndubuisi/",
+      "location": "United States",
+      "availability": "Available for part-time, contract, and project-based work",
+      "status": "placeholder",
+      "_meta": "Needs email. Availability is limited by academic schedule (graduating 2027)."
+    }
+  },
+  "project_brief": {
+    "build_status": {
+      "ready": ["theme"],
+      "needs_validation": ["consultant", "bio"],
+      "blocked": ["hero", "painPoints", "qualifiers", "services", "process", "testimonials", "caseStudies", "faq", "contact", "personalNote"]
+    },
+    "critical_blockers": [
+      "This is a current undergraduate student (Clemson, graduating 2027), not an established consultant",
+      "No professional consulting experience or client outcomes",
+      "No email or contact information",
+      "No testimonials, case studies, or verifiable metrics",
+      "Most sections are placeholder and would need significant content development",
+      "A portfolio site may be more appropriate than a consultant website at this stage"
+    ],
+    "client_meeting_agenda": [
+      "Confirm whether this should be a consultant site or a portfolio/personal brand site",
+      "Discuss timeline: build now or wait until closer to graduation?",
+      "Identify what kind of freelance or project work Milka is actually seeking",
+      "Collect email and headshot"
+    ]
+  },
+  "metadata": {
+    "title": "Milka Ndubuisi | Tech & Project Management",
+    "description": "Computer science student at Clemson University with experience in cybersecurity research, AI training, and project coordination. Aspiring project manager bridging tech and strategy.",
+    "ogImage": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310664/consultants/milka-ndubuisi.png",
+    "_meta": "SEO positions for future career, not current consulting practice."
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "site_config": {
+    "theme": {
+      "accentColor": "#2563eb",
+      "fonts": {
+        "serif": "Crimson Pro",
+        "sans": "Inter"
+      },
+      "_meta": "Corporate blue suits his Intel/Fortune 100 background. Clean/Professional pairing reflects enterprise credibility."
+    },
+    "consultant": {
+      "name": "Drew Jensen",
+      "role": "Executive Coach & Leadership Development Consultant",
+      "tagline": "Helping leaders and teams unlock high-performance cultures through coaching, engagement, and organizational change.",
+      "email": "",
+      "location": "Greater Phoenix Area",
+      "linkedin": "https://www.linkedin.com/in/aarondrewjensen/",
+      "calendly": "",
+      "_meta": "Email and Calendly need client input. Role from his independent consultant title."
+    },
+    "hero": {
+      "headline": "{accent}High-performance cultures{/accent} for tech leaders",
+      "subtext": "I coach executives and leadership teams to build the cultures, systems, and engagement that drive retention and results at scale.",
+      "ctaText": "Let's Connect",
+      "stats": [
+        {
+          "value": 250,
+          "prefix": "",
+          "suffix": "+",
+          "label": "Leaders & Executives Coached",
+          "isPlaceholder": false
+        },
+        {
+          "value": 93,
+          "prefix": "",
+          "suffix": "%",
+          "label": "Employee Retention Achieved",
+          "isPlaceholder": false
+        },
+        {
+          "value": 15,
+          "prefix": "",
+          "suffix": "+",
+          "label": "Years Coaching in Tech",
+          "isPlaceholder": false
+        }
+      ],
+      "credibilityBar": {
+        "logos": ["Intel Corporation", "BetterUp", "CircleSpace", "LHH"],
+        "affiliations": ["Certified Professional Integrated Coach", "ICF International Prism Award (2022)", "BetterUp Executive Coach"],
+        "isPlaceholder": false
+      },
+      "headshot": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774307741/consultants/drew-jensen.png",
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Headline derived from his core focus: culture, engagement, and performance in tech organizations. [What]=High-performance cultures, [Who]=tech leaders. Stats are strong and verified from LinkedIn: 250+ coached, 93% retention at Intel, 15+ years.",
+        "alternatives": [
+          "Lead with coaching angle: '{accent}Executive coaching{/accent} for leaders who build cultures'",
+          "Lead with scale: '{accent}Culture at scale{/accent} for enterprise leadership teams'"
+        ],
+        "ask": "Do you want to position for tech industry specifically, or broaden to all industries?"
+      }
+    },
+    "painPoints": {
+      "label": "The Gap",
+      "headline": "When growth outpaces your culture",
+      "description": "You have the strategy and the talent. But the culture is not keeping up with the pace of change.",
+      "painPoints": [
+        {
+          "label": "Retention Is Slipping",
+          "text": "Your best people are leaving, and exit interviews are not telling you why. The real issue is that leaders are not equipped to create the environments people want to stay in.",
+          "iconKeyword": "users"
+        },
+        {
+          "label": "New Leaders Struggling",
+          "text": "Executive hires take 6 to 12 months to get up to speed, and some never fully integrate. The onboarding experience is not setting them up for success.",
+          "iconKeyword": "clock"
+        },
+        {
+          "label": "Engagement Feels Hollow",
+          "text": "You run surveys and town halls, but the numbers are flat. Programs exist on paper, but they are not translating into how people actually experience work.",
+          "iconKeyword": "chart"
+        },
+        {
+          "label": "Managers Without Tools",
+          "text": "Your managers were promoted for technical excellence, not people skills. They are struggling with the human side of leadership and it shows in their teams.",
+          "iconKeyword": "target"
+        }
+      ],
+      "bridge": "Culture does not happen by accident. It is built through intentional coaching, leadership development, and systems that make engagement real.",
+      "quote": "Creating environments where people thrive is what I love about this work.",
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Pain points map to the inverse of his Intel achievements: retention (he drove 93%), onboarding (he overhauled executive onboarding), engagement (his engagement manager role), and manager development (he trained 13,000 managers).",
+        "alternatives": [
+          "More strategic: focus on organizational change, culture transformation at scale",
+          "More individual: focus on executive burnout, leadership identity, career transitions"
+        ],
+        "ask": "Are your ideal clients more focused on organizational culture issues or individual executive development?"
+      }
+    },
+    "qualifiers": {
+      "label": "Who I Work With",
+      "headline": "This might be a fit if...",
+      "description": "I partner with organizations and leaders ready to invest in the coaching and culture work that drives lasting performance.",
+      "items": [
+        "You lead a growing or restructuring organization and need to protect your culture through the transition",
+        "You are onboarding senior leaders and want them productive in 90 days, not 12 months",
+        "You want your managers to lead people, not just manage tasks",
+        "You need a coaching program that produces measurable engagement and retention results",
+        "You are in tech and understand that culture is a competitive advantage, not an HR initiative",
+        "You value a coach with deep enterprise experience, not just frameworks and theory"
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Derived from his Intel track record: onboarding acceleration, manager training, engagement programs, retention. He is clearly enterprise-oriented.",
+        "alternatives": [
+          "Narrower: Fortune 500 tech companies only",
+          "Broader: include mid-market companies and startups scaling leadership"
+        ],
+        "ask": "Are you targeting enterprise clients only, or also mid-market companies scaling their leadership?"
+      }
+    },
+    "bio": {
+      "label": "About",
+      "headline": "Drew Jensen",
+      "careerPrimary": [
+        {
+          "period": "2024-Present",
+          "role": "Executive Coach & Leadership Development Consultant",
+          "company": "Independent"
+        },
+        {
+          "period": "2025-Present",
+          "role": "Executive Coach",
+          "company": "BetterUp"
+        },
+        {
+          "period": "2026-Present",
+          "role": "Facilitation Guide, Executive Leadership Development",
+          "company": "CircleSpace"
+        }
+      ],
+      "careerEarlier": [
+        {
+          "period": "2015-2024",
+          "role": "Multiple Leadership Roles (Executive Coach, Engagement Manager, Onboarding Coach, Coaching Program Manager, Instructional Designer, Marketing Director)",
+          "company": "Intel Corporation"
+        }
+      ],
+      "credentials": [
+        {
+          "type": "Certificate",
+          "detail": "Certified Professional Integrated Coach, The Institute for Integrative Intelligence"
+        },
+        {
+          "type": "Certificate",
+          "detail": "Facilitation Boot Camp, MANY-TO-ONE"
+        },
+        {
+          "type": "Undergraduate",
+          "detail": "BS Computer Science, Arizona State University"
+        },
+        {
+          "type": "Award",
+          "detail": "ICF International Prism Award (2022) for Intel's coaching program"
+        }
+      ],
+      "narrativeParagraphs": [
+        "Drew Jensen has spent over two decades in leadership development and organizational change, including nearly a decade at Intel Corporation where he coached 250+ leaders and executives. As Employee Engagement Manager, he maintained 93% retention across a newly formed 7,000-person global organization generating $6-8 billion annually. He overhauled Intel's executive onboarding framework in four months, cutting time-to-productivity from 6-12 months to 90 days for incoming VPs and C-suite leaders.",
+        "At Intel, Drew also managed the company's coaching program, expanding it to a network of 250+ certified coaches globally and earning the prestigious ICF International Prism Award in 2022. He trained 13,000 managers in nine months through a new corporate management course, and led learning content development for a culture transformation that engaged 110,000 employees worldwide.",
+        "Drew now works as an independent executive coach, BetterUp coach, and CircleSpace facilitation guide. He brings a rare combination of enterprise-scale operational experience and one-on-one coaching depth. His background in computer science and strategic product marketing gives him a technical fluency that resonates with the tech leaders he serves."
+      ],
+      "highlights": [
+        {
+          "value": "250+",
+          "label": "Leaders Coached",
+          "context": "At Intel and independently"
+        },
+        {
+          "value": "93%",
+          "label": "Retention Rate",
+          "context": "Across 7,000-person global org at Intel"
+        },
+        {
+          "value": "13K",
+          "label": "Managers Trained",
+          "context": "Corporate management course in 9 months"
+        }
+      ],
+      "photo": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774307741/consultants/drew-jensen.png",
+      "status": "ready",
+      "_meta": "Very strong profile with concrete metrics. Intel career provides exceptional credibility. Needs photo."
+    },
+    "services": {
+      "label": "How We Work Together",
+      "headline": "Coaching and leadership development for organizations that take culture seriously",
+      "tagline": "From executive coaching to large-scale culture programs, every engagement is built on measurable outcomes.",
+      "packages": [
+        {
+          "name": "Executive Coaching",
+          "outcome": "Sharpen your leadership, increase your impact, and build the teams and culture you want to be known for",
+          "timeline": "3-6 Months",
+          "description": "One-on-one coaching for executives and senior leaders. Focused on performance, leadership presence, team dynamics, and navigating organizational complexity.",
+          "deliverables": [
+            "Weekly or biweekly coaching sessions",
+            "Leadership assessment and development plan",
+            "360 feedback integration",
+            "Progress measurement against defined goals"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "Executive Onboarding Acceleration",
+          "outcome": "Get new senior leaders productive in 90 days instead of 6-12 months",
+          "timeline": "90 Days",
+          "description": "Structured onboarding coaching for incoming VPs, directors, and C-suite leaders. Based on the framework Drew built at Intel for 75+ executive hires.",
+          "deliverables": [
+            "Onboarding assessment and integration plan",
+            "Stakeholder mapping and relationship strategy",
+            "Weekly coaching through the 90-day ramp",
+            "Transition success review"
+          ],
+          "highlight": false
+        },
+        {
+          "name": "Leadership Development Program",
+          "outcome": "Build a coaching culture that scales leadership capability across your organization",
+          "timeline": "6-12 Months",
+          "description": "Multi-month programs combining coaching, facilitation, and instructional design to develop leaders at scale. Designed for organizations investing in their leadership pipeline.",
+          "deliverables": [
+            "Custom program design and facilitation",
+            "Manager and leader training workshops",
+            "Internal coach development and certification",
+            "Engagement and retention measurement"
+          ],
+          "highlight": false
+        }
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Three tiers map directly to his Intel experience: 1:1 executive coaching, onboarding acceleration (his signature achievement), and large-scale leadership programs. The onboarding offer is a strong differentiator.",
+        "alternatives": [
+          "Add a career transition coaching package (he did this at LHH)",
+          "Add a women-in-tech leadership development offer (he ran these conferences at Intel)"
+        ],
+        "ask": "Do you want to offer onboarding acceleration as a standalone service? It is your strongest differentiator."
+      }
+    },
+    "process": {
+      "label": "The Roadmap",
+      "headline": "From assessment to transformation",
+      "steps": [
+        {
+          "num": "01",
+          "title": "Discover",
+          "description": "We start by understanding your organizational context, leadership challenges, and what success looks like. No assumptions, just honest assessment.",
+          "duration": "1-2 sessions",
+          "focus": "Assessment",
+          "output": "Clear picture of goals and gaps"
+        },
+        {
+          "num": "02",
+          "title": "Design",
+          "description": "Based on what we learn, we build a coaching or development plan tailored to your specific situation. Every program is custom, not off the shelf.",
+          "duration": "1-2 weeks",
+          "focus": "Strategy",
+          "output": "Custom engagement plan"
+        },
+        {
+          "num": "03",
+          "title": "Execute",
+          "description": "The real work: coaching sessions, workshops, and facilitation designed to shift behavior and build capability at the individual and team level.",
+          "duration": "Ongoing",
+          "focus": "Implementation",
+          "output": "Measurable behavior change"
+        },
+        {
+          "num": "04",
+          "title": "Measure",
+          "description": "We track progress against defined metrics: engagement scores, retention rates, time-to-productivity, leadership effectiveness indicators.",
+          "duration": "Quarterly",
+          "focus": "Accountability",
+          "output": "Data-driven progress reporting"
+        },
+        {
+          "num": "05",
+          "title": "Scale",
+          "description": "As individual coaching produces results, we build the internal capability to sustain and extend the impact across the organization.",
+          "duration": "Transition phase",
+          "focus": "Sustainability",
+          "output": "Self-sustaining coaching culture"
+        }
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Process reflects his enterprise mindset: assess, design, execute, measure, scale. The measurement step is critical for his enterprise clients who need ROI data.",
+        "alternatives": [
+          "Simpler 3-step: Assess, Coach, Sustain",
+          "More agile: short sprints with frequent check-ins"
+        ],
+        "ask": "Do you have a signature coaching framework or process you walk clients through?"
+      }
+    },
+    "testimonials": {
+      "label": "What People Say",
+      "headline": "From leaders who have done the work",
+      "testimonials": [],
+      "status": "placeholder",
+      "_meta": "No LinkedIn recommendations in extracted data. With 250+ leaders coached, testimonials should be easy to collect."
+    },
+    "caseStudies": {
+      "label": "In Practice",
+      "headline": "Selected Work",
+      "caseStudies": [
+        {
+          "client": "Intel Corporation",
+          "industry": "Semiconductor / Technology",
+          "year": "2015-2024",
+          "headline": "Built and scaled coaching culture across 110,000-employee organization",
+          "challenge": "Newly formed 7,000-person global organization needed to establish culture, retain talent, and develop leaders during rapid organizational change",
+          "approach": "Executive coaching, employee engagement programs, executive onboarding overhaul, manager training at scale, coaching program expansion to 250+ certified coaches",
+          "outcome": "93% retention rate, 13,000 managers trained in 9 months, executive onboarding cut from 6-12 months to 90 days, ICF International Prism Award 2022",
+          "stat": {
+            "value": "93%",
+            "label": "Employee Retention"
+          },
+          "isPlaceholder": false
+        }
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Intel case study is real and well-documented with concrete metrics. This is not a placeholder. Additional client case studies from BetterUp or independent work would strengthen this section.",
+        "alternatives": [
+          "Break into multiple Intel case studies (onboarding, coaching program, manager training)",
+          "Add BetterUp or CircleSpace engagements when available"
+        ],
+        "ask": "Can you share outcomes from your BetterUp or independent coaching work for additional case studies?"
+      }
+    },
+    "personalNote": {
+      "label": "Why I Do This",
+      "headline": "A note from Drew",
+      "paragraphs": [
+        "I find immense satisfaction in helping individuals and teams unlock their potential. Over two decades of leadership development work, I have had the privilege of coaching more than 250 leaders and executives. Each session is an opportunity to witness transformation, whether it is enhancing performance metrics or fostering a culture that drives success.",
+        "At Intel, I was fortunate enough to play a role in shaping a new global organization of 7,000 people. We achieved a 93% employee retention rate while generating between $6 and $8 billion annually. It is moments like these that remind me why I love what I do: creating environments where people thrive.",
+        "I am also passionate about empowering women in technology and committed to continuous learning. Whether it is honing skills through Toastmasters or engaging with fellow coaches, I believe in the power of community and connection. If you are seeking coaching support for yourself or your team, I would welcome the conversation."
+      ],
+      "signature": "Drew",
+      "status": "inferred",
+      "_meta": "Derived from his LinkedIn About section. Authentic voice, strong credibility through specific achievements. His women-in-tech advocacy is a differentiator worth highlighting."
+    },
+    "faq": {
+      "headline": "Common Questions",
+      "faqs": [
+        {
+          "question": "What kind of executives do you typically coach?",
+          "answer": ""
+        },
+        {
+          "question": "How does your executive onboarding acceleration program work?",
+          "answer": ""
+        },
+        {
+          "question": "What makes your approach different from other executive coaches?",
+          "answer": ""
+        },
+        {
+          "question": "Can you work with organizations outside of tech?",
+          "answer": ""
+        },
+        {
+          "question": "How do you measure coaching ROI?",
+          "answer": ""
+        },
+        {
+          "question": "Do you offer group coaching or team facilitation?",
+          "answer": ""
+        }
+      ],
+      "status": "placeholder",
+      "_meta": "Questions reflect his enterprise positioning. Answers need Drew's voice."
+    },
+    "contact": {
+      "label": "Get in Touch",
+      "headlineLine1": "Ready to build",
+      "headlineLine2": "a culture that performs?",
+      "body": "Whether you need executive coaching, onboarding support, or a full leadership development program, it starts with a conversation about what your organization needs.",
+      "email": "",
+      "calendly": "",
+      "linkedin": "https://www.linkedin.com/in/aarondrewjensen/",
+      "location": "Greater Phoenix Area",
+      "availability": "Available for remote coaching and in-person engagements",
+      "status": "placeholder",
+      "_meta": "Needs email and Calendly. His BetterUp profile could also be linked."
+    }
+  },
+  "project_brief": {
+    "build_status": {
+      "ready": ["bio", "theme", "consultant", "caseStudies"],
+      "needs_validation": ["hero", "painPoints", "qualifiers", "services", "process", "personalNote"],
+      "blocked": ["testimonials", "faq", "contact"]
+    },
+    "critical_blockers": [
+      "No email address available",
+      "No testimonials extracted from LinkedIn",
+      "FAQ answers require Drew's voice",
+      "Needs headshot photo"
+    ],
+    "client_meeting_agenda": [
+      "Confirm target audience: tech industry only or broader?",
+      "Discuss onboarding acceleration as a standalone flagship service",
+      "Ask about women-in-tech leadership as a positioning element",
+      "Request testimonials from Intel coaching clients or BetterUp engagements",
+      "Discuss pricing model and engagement structure",
+      "Collect email, Calendly link, and headshot"
+    ]
+  },
+  "metadata": {
+    "title": "Drew Jensen | Executive Coach & Leadership Development",
+    "description": "Executive coach and leadership development consultant with 15+ years in tech. Former Intel leader who coached 250+ executives and built coaching culture across 110,000 employees.",
+    "ogImage": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774307741/consultants/drew-jensen.png",
+    "_meta": "Strong SEO play on Intel credibility and concrete metrics."
+  }
+}

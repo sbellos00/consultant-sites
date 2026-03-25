@@ -1,0 +1,398 @@
+{
+  "site_config": {
+    "theme": {
+      "accentColor": "#dc2626",
+      "fonts": {
+        "serif": "Playfair Display",
+        "sans": "DM Sans"
+      },
+      "_meta": "Bold red for media/entertainment energy. Playfair Display is editorial and prestigious, matching her media personality brand."
+    },
+    "consultant": {
+      "name": "Erica Collins",
+      "role": "Media Personality, Professional Speaker & AI Strategist",
+      "tagline": "Empowering entrepreneurs and small businesses through media, advocacy, and emerging technology.",
+      "email": "",
+      "location": "New York City Metropolitan Area",
+      "linkedin": "https://www.linkedin.com/in/ecandassociates/",
+      "calendly": "",
+      "_meta": "Email and Calendly need client input. Multiple Twitter handles could be linked."
+    },
+    "hero": {
+      "headline": "{accent}Media-powered advocacy{/accent} for entrepreneurs",
+      "subtext": "I amplify the stories and strategies of entrepreneurs through television, speaking, publishing, and AI consulting.",
+      "ctaText": "Let's Connect",
+      "stats": [
+        {
+          "value": 19,
+          "prefix": "",
+          "suffix": "+",
+          "label": "Years in Media",
+          "isPlaceholder": false
+        },
+        {
+          "value": 14,
+          "prefix": "",
+          "suffix": "M",
+          "label": "Estimated Audience Reach",
+          "isPlaceholder": false
+        }
+      ],
+      "credibilityBar": {
+        "logos": ["America's Enterprise", "SheKnows Media", "BlogHer", "Sirius XM", "NBC Philadelphia", "Entertainment Tonight", "The George Washington University", "Mercy University"],
+        "affiliations": ["Executive Education Instructor (AI & Women in Leadership)", "Published Author", "Former Miss Plus America"],
+        "isPlaceholder": false
+      },
+      "headshot": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310582/consultants/erica-collins.jpg",
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Headline captures her unique angle: using media as a tool for entrepreneurial advocacy. [What]=Media-powered advocacy, [Who]=entrepreneurs. The 14M audience reach is from her stated Blog Talk Radio + TV cable estimates.",
+        "alternatives": [
+          "Lead with speaking: '{accent}Conscious thought leadership{/accent} for aspiring entrepreneurs'",
+          "Lead with AI: '{accent}AI strategy and media{/accent} for small businesses'"
+        ],
+        "ask": "What is your primary focus right now: media production, speaking, AI consulting, or lobbying/advocacy?"
+      }
+    },
+    "painPoints": {
+      "label": "The Gap",
+      "headline": "When your story is not reaching people",
+      "description": "You built something real. But without the right platform, the right voice, and the right strategy, your impact stays small.",
+      "painPoints": [
+        {
+          "label": "Invisible Expertise",
+          "text": "You know your industry inside and out, but nobody outside your network knows you exist. Your expertise deserves a bigger stage.",
+          "iconKeyword": "eye"
+        },
+        {
+          "label": "Media Without Strategy",
+          "text": "You have a social presence but no real media strategy. Press hits are random, not intentional. Your brand is scattered across platforms with no cohesive message.",
+          "iconKeyword": "target"
+        },
+        {
+          "label": "Technology Overwhelm",
+          "text": "AI and emerging tech are changing everything, but you do not know where to start. You need guidance that is practical, not hype.",
+          "iconKeyword": "cpu"
+        },
+        {
+          "label": "No Seat at the Table",
+          "text": "Policy decisions that affect your business are being made without your voice. Small business advocacy requires connections and experience most entrepreneurs do not have.",
+          "iconKeyword": "users"
+        }
+      ],
+      "bridge": "You need more than marketing. You need an advocate with the platform, the relationships, and the strategic vision to amplify your impact.",
+      "quote": "Erica provides the correct balance of challenge and motivation.",
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Pain points map to her four domains: media visibility, strategic communications, AI consulting, and small business advocacy/lobbying.",
+        "alternatives": [
+          "Narrower: focus only on media and speaking",
+          "More political: emphasize lobbying and policy advocacy for small businesses"
+        ],
+        "ask": "Which of your services do most clients come to you for first: media, speaking, AI consulting, or advocacy?"
+      }
+    },
+    "qualifiers": {
+      "label": "Who I Work With",
+      "headline": "This might be a fit if...",
+      "description": "I partner with entrepreneurs, small businesses, and organizations ready to amplify their message and impact.",
+      "items": [
+        "You are an entrepreneur with a story worth telling and need help getting it in front of the right audience",
+        "You want to leverage media, TV, or podcasting to grow your brand and credibility",
+        "You are a small business looking for AI strategy that is practical and actionable",
+        "You need a professional speaker who brings energy, authenticity, and real-world experience",
+        "You are in food, fashion, entertainment, or tech and want someone who understands your industry",
+        "You are an organization looking for advocacy and lobbying support for small business interests"
+      ],
+      "status": "inferred",
+      "_meta": "Derived from her diverse career spanning media, food industry (sofi award), fashion (plus modeling), and small business advocacy."
+    },
+    "bio": {
+      "label": "About",
+      "headline": "Erica Collins",
+      "careerPrimary": [
+        {
+          "period": "2015-Present",
+          "role": "Executive Producer & Host",
+          "company": "America's Enterprise (TV & Radio)"
+        },
+        {
+          "period": "2025-Present",
+          "role": "Business Owner",
+          "company": "Empower Media Publishing L.L.C."
+        },
+        {
+          "period": "2019-Present",
+          "role": "President",
+          "company": "America's Entrepreneur Enterprise L.L.C."
+        }
+      ],
+      "careerEarlier": [
+        {
+          "period": "2015-Present",
+          "role": "SheKnows Expert & Contributor",
+          "company": "SheKnows Media / BlogHer"
+        },
+        {
+          "period": "1997-Present",
+          "role": "Owner",
+          "company": "E.C. and Associates, L.L.C."
+        },
+        {
+          "period": "1992-Present",
+          "role": "Pioneer Plus Model",
+          "company": "Various (Macy's, Bloomingdale's, Liz Claiborne)"
+        }
+      ],
+      "credentials": [
+        {
+          "type": "Undergraduate",
+          "detail": "BA Sociology (Minor: Theater/Dance, Concentration: Radio/TV), The George Washington University"
+        },
+        {
+          "type": "Certificate",
+          "detail": "Executive Education Instructor (Women in Leadership & AI Strategies), Mercy University"
+        },
+        {
+          "type": "Award",
+          "detail": "sofi Award Winner (Specialty Food Association team)"
+        }
+      ],
+      "narrativeParagraphs": [
+        "Erica Collins is a media personality, professional speaker, author, and AI strategist with 19+ years of diverse media experience spanning local, national, international, and political news, sports, and entertainment television. She is the Executive Producer and Host of America's Enterprise, a TV cable and streaming show with an estimated combined audience of 14 million listeners and viewers.",
+        "Erica's career spans an unusually wide range: she is a published author, a former Miss Plus America who modeled for Macy's, Bloomingdale's, and Liz Claiborne, a SheKnows Media expert connected to 83 million monthly visitors, and a lobbyist and small business advocate. She has appeared on Sirius XM, NBC Philadelphia, Entertainment Tonight, and iHeart Radio, and has spoken at events including the Rainbow Push Coalition International Convention and African Arts & Fashion Week.",
+        "In 2025, she earned her Executive Education Instructor certificate from Mercy University in Women in Leadership and AI Strategies, adding emerging technology consulting to her already diverse portfolio. She is the president of a 501(c)(3) nonprofit focused on the wellbeing of children, women, and men, and continues to advocate for entrepreneurs and small businesses through media, speaking, and direct advocacy."
+      ],
+      "highlights": [
+        {
+          "value": "14M",
+          "label": "Audience Reach",
+          "context": "Combined TV cable, streaming, and Blog Talk Radio"
+        },
+        {
+          "value": "19+",
+          "label": "Years in Media",
+          "context": "Television, radio, and digital platforms"
+        }
+      ],
+      "photo": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310582/consultants/erica-collins.jpg",
+      "status": "ready",
+      "_meta": "Very diverse profile. The challenge is focus: she does media, speaking, modeling, advocacy, publishing, AI, and nonprofit work. The site will need to pick a lane or present a coherent umbrella brand."
+    },
+    "services": {
+      "label": "How We Work Together",
+      "headline": "Media, speaking, and strategy for entrepreneurs who want to be heard",
+      "tagline": "From TV appearances to AI strategy, I help entrepreneurs amplify their impact.",
+      "packages": [
+        {
+          "name": "Professional Speaking",
+          "outcome": "An energetic, authentic keynote that motivates your audience and delivers practical takeaways",
+          "timeline": "Single event",
+          "description": "Professional speaking for conferences, corporate events, and organizations. Topics include entrepreneurship, media strategy, AI for small businesses, women in leadership, and building a personal brand.",
+          "deliverables": [
+            "Custom keynote or panel appearance",
+            "Pre-event consultation",
+            "Audience Q&A",
+            "Optional follow-up resources"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "Media & Brand Strategy",
+          "outcome": "A clear media strategy that gets your story in front of the right audience on the right platforms",
+          "timeline": "Project-based",
+          "description": "Media consulting for entrepreneurs and businesses looking to build visibility through TV, podcasting, digital media, and press. Drawing on 19+ years of producing and hosting across multiple platforms.",
+          "deliverables": [
+            "Media strategy and platform audit",
+            "Messaging and positioning guidance",
+            "Podcast or show appearance coordination",
+            "Press and media outreach support"
+          ],
+          "highlight": false
+        },
+        {
+          "name": "AI Consulting for Small Business",
+          "outcome": "A practical AI adoption plan that saves time and creates competitive advantage without the hype",
+          "timeline": "Project-based",
+          "description": "AI strategy and implementation guidance for small businesses and entrepreneurs. Grounded in her Executive Education certification in AI Strategies from Mercy University.",
+          "deliverables": [
+            "AI readiness assessment",
+            "Tool selection and implementation plan",
+            "Team training and adoption support",
+            "Ongoing strategy advisory"
+          ],
+          "highlight": false
+        }
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Three services capture her primary offerings: speaking (her longest-standing career), media consulting (her deepest expertise), and AI strategy (her newest credential). Lobbying/advocacy could be a fourth.",
+        "alternatives": [
+          "Add lobbying/advocacy as a service for organizations",
+          "Add publishing/content strategy for entrepreneurs building platforms"
+        ],
+        "ask": "Which services generate the most revenue and client interest right now?"
+      }
+    },
+    "process": {
+      "label": "The Roadmap",
+      "headline": "From invisible to influential",
+      "steps": [
+        {
+          "num": "01",
+          "title": "Listen",
+          "description": "We start by understanding your story, your audience, and what you want to achieve. Every engagement begins with clarity on what success looks like for you.",
+          "duration": "1 session",
+          "focus": "Discovery",
+          "output": "Clear goals and audience profile"
+        },
+        {
+          "num": "02",
+          "title": "Strategize",
+          "description": "We develop a media, speaking, or AI strategy tailored to your business, your audience, and your budget. No cookie-cutter approaches.",
+          "duration": "1-2 weeks",
+          "focus": "Planning",
+          "output": "Custom strategy and action plan"
+        },
+        {
+          "num": "03",
+          "title": "Amplify",
+          "description": "We execute: media placements, speaking engagements, AI implementation, or brand strategy. I bring my network, my platform, and my experience to the table.",
+          "duration": "Ongoing",
+          "focus": "Execution",
+          "output": "Increased visibility and impact"
+        },
+        {
+          "num": "04",
+          "title": "Sustain",
+          "description": "We build the systems and habits that keep your momentum going. The goal is not one hit, it is sustained visibility and growth.",
+          "duration": "Ongoing",
+          "focus": "Sustainability",
+          "output": "Long-term brand and media presence"
+        }
+      ],
+      "status": "inferred",
+      "_meta": "Process is generic by necessity given her diverse offerings. A signature framework would strengthen this."
+    },
+    "testimonials": {
+      "label": "What People Say",
+      "headline": "From clients and collaborators",
+      "testimonials": [],
+      "status": "placeholder",
+      "_meta": "Tressy Hart (President, BPW/TN) has a quote in her summary that could be a testimonial."
+    },
+    "caseStudies": {
+      "label": "In Practice",
+      "headline": "Selected Work",
+      "caseStudies": [
+        {
+          "client": "America's Enterprise",
+          "industry": "Media / Entrepreneurship",
+          "year": "2010-Present",
+          "headline": "Built a media platform reaching 14 million across TV and radio",
+          "challenge": "Creating an enterprise-focused media platform that amplifies entrepreneur stories at scale",
+          "approach": "Produced and hosted Blog Talk Radio's Enterprise and America's Enterprise TV, interviewing entrepreneurs across sports, food, tech, fashion, and entertainment",
+          "outcome": "14 million combined audience across TV cable, streaming, and online radio",
+          "stat": {
+            "value": "14M",
+            "label": "Audience Reach"
+          },
+          "isPlaceholder": true
+        }
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Her own platform is her strongest case study. Client-specific results from speaking, AI consulting, or media strategy would be ideal additions.",
+        "alternatives": [
+          "Feature specific entrepreneur clients she has amplified through her platform",
+          "Add the Rainbow Push Coalition book launch as a case study"
+        ],
+        "ask": "Can you share specific client outcomes from your speaking, media consulting, or AI strategy work?"
+      }
+    },
+    "personalNote": {
+      "label": "Why I Do This",
+      "headline": "A note from Erica",
+      "paragraphs": [
+        "I have been telling stories and building platforms for nearly two decades. From the first time I stepped in front of a microphone to hosting America's Enterprise for millions of viewers, my mission has stayed the same: amplify the voices of entrepreneurs who are building something real.",
+        "My path has been anything but conventional. I have been a model, a pageant queen, a lobbyist, an author, and now an AI strategist. What connects all of it is a belief that everyone deserves a platform, and that the right story told to the right audience can change everything.",
+        "If you are building something worth sharing, I want to help you get it in front of the people who need to hear it."
+      ],
+      "signature": "Erica",
+      "status": "inferred",
+      "_meta": "Synthesized from her LinkedIn summary and career arc. Her unconventional path is a strength worth owning."
+    },
+    "faq": {
+      "headline": "Common Questions",
+      "faqs": [
+        {
+          "question": "What topics do you speak on?",
+          "answer": ""
+        },
+        {
+          "question": "How do I book you for a speaking engagement?",
+          "answer": ""
+        },
+        {
+          "question": "What does your AI consulting for small businesses involve?",
+          "answer": ""
+        },
+        {
+          "question": "Can I be a guest on America's Enterprise?",
+          "answer": ""
+        },
+        {
+          "question": "Do you offer media strategy for individuals or only businesses?",
+          "answer": ""
+        },
+        {
+          "question": "What industries do you specialize in?",
+          "answer": ""
+        }
+      ],
+      "status": "placeholder",
+      "_meta": "Answers need Erica's voice."
+    },
+    "contact": {
+      "label": "Get in Touch",
+      "headlineLine1": "Ready to",
+      "headlineLine2": "amplify your story?",
+      "body": "Whether you need a speaker, a media strategist, or someone to help you navigate AI for your business, it starts with a conversation.",
+      "email": "",
+      "calendly": "",
+      "linkedin": "https://www.linkedin.com/in/ecandassociates/",
+      "location": "New York City Metropolitan Area",
+      "availability": "Available for speaking, media consulting, and AI strategy engagements nationwide",
+      "status": "placeholder",
+      "_meta": "Needs email. Her multiple social handles (Twitter: @EnterpriseECAA, @EricaCollins) could be linked."
+    }
+  },
+  "project_brief": {
+    "build_status": {
+      "ready": ["bio", "theme", "consultant"],
+      "needs_validation": ["hero", "painPoints", "qualifiers", "services", "process", "personalNote", "caseStudies"],
+      "blocked": ["testimonials", "faq", "contact"]
+    },
+    "critical_blockers": [
+      "No email address available",
+      "Positioning is very broad: media, speaking, AI, advocacy, publishing, modeling. Site needs a clear primary focus.",
+      "No testimonials extracted (Tressy Hart quote from summary could be sourced)",
+      "FAQ answers need Erica's voice",
+      "Current company is 'TBA' with a 'Global Director' title starting March 2026, which may change positioning"
+    ],
+    "client_meeting_agenda": [
+      "What is the 'TBA' Global Director role? This may reshape the entire site.",
+      "Clarify primary positioning: which 2-3 services should the site lead with?",
+      "Discuss the AI consulting credential: is this a primary revenue driver or supplementary?",
+      "Ask about specific client outcomes from speaking and media work",
+      "Discuss whether lobbying/advocacy belongs on this site",
+      "Collect email, Calendly link, and headshot"
+    ]
+  },
+  "metadata": {
+    "title": "Erica Collins | Media Personality, Speaker & AI Strategist",
+    "description": "Media personality, professional speaker, and AI strategist empowering entrepreneurs through television, publishing, and strategic consulting. 19+ years in media with a 14M audience reach.",
+    "ogImage": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310582/consultants/erica-collins.jpg",
+    "_meta": "SEO covers her three main positioning pillars."
+  }
+}

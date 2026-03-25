@@ -1,0 +1,67 @@
+/* Consultant Template - Studio/Editorial Aesthetic */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FFFCF8; /* Warm paper */
+  color: #1A1A1A; /* Near black */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: var(--font-serif), serif;
+  font-variation-settings: "SOFT" 50, "WONK" 0;
+}
+
+body, p, .font-sans {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.refined-heading {
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  letter-spacing: -0.03em;
+}
+
+/* Selection */
+::selection {
+  background-color: #1A1A1A;
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid #1A1A1A;
+  outline-offset: 4px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFFCF8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E5E5E5;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1A1A1A;
+}
+
+/* Utility: Grain texture */
+.bg-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+/* Utility: ensure full height for flex containers */
+.min-h-screen {
+  min-height: 100vh;
+}

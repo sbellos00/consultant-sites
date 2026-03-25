@@ -1,0 +1,1 @@
+export { ConsultantTemplateFriendly } from "./ConsultantTemplateFriendly";

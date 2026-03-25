@@ -1,0 +1,4 @@
+# Notion
+NOTION_API_KEY=your-notion-api-key-here
+GOOGLE_CLOUD_API_KEY=AQ.Ab8RN6JqNph-S_O75et69NqOPpWjkQdbm7-QkJ_H03hzoSLzHg
+GEMINI_MODEL=gemini-3-pro-preview

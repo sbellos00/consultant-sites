@@ -1,0 +1,69 @@
+/* Consultant Template - Minimal/Clean Aesthetic */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fffbeb;
+  color: #292524;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Font families - Using ITC Garamond Condensed for headings, SF Pro Display for body */
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: "ITC Garamond Condensed", Georgia, serif;
+}
+
+body, p, .font-sans {
+  font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Selection */
+::selection {
+  background-color: #292524;
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid #292524;
+  outline-offset: 4px;
+}
+
+/* Scrollbar - Minimal style */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fffbeb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #fcd34d;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #fbbf24;
+}
+
+/* Preview mode animations */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(41, 37, 36, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 20px 4px rgba(41, 37, 36, 0.1);
+  }
+}
+
+.preview-highlight {
+  animation: pulse-glow 2s infinite;
+}
+
+/* Utility: ensure full height for flex containers */
+.min-h-screen {
+  min-height: 100vh;
+}

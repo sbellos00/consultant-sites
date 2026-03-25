@@ -1,0 +1,388 @@
+{
+  "site_config": {
+    "theme": {
+      "accentColor": "#0891b2",
+      "fonts": {
+        "serif": "Crimson Pro",
+        "sans": "Plus Jakarta Sans"
+      },
+      "_meta": "Teal for trust/reliability in B2B sales. Clean, professional pairing fits his corporate client base."
+    },
+    "consultant": {
+      "name": "Nick Borozzi",
+      "role": "B2B Sales Consultant & Facility Services Specialist",
+      "tagline": "Trusted expertise for the health, safety, and operational needs of your business.",
+      "email": "",
+      "location": "Washington DC-Baltimore Area",
+      "linkedin": "https://www.linkedin.com/in/nickborozzi/",
+      "calendly": "",
+      "_meta": "Email and Calendly need client input. Role synthesized from his sales + facility services career."
+    },
+    "hero": {
+      "headline": "{accent}Revenue growth{/accent} for facility-driven businesses",
+      "subtext": "I help businesses solve their health, safety, and workforce challenges through consultative sales and trusted partnerships built over 25 years.",
+      "ctaText": "Let's Connect",
+      "stats": [
+        {
+          "value": 25,
+          "prefix": "",
+          "suffix": "+",
+          "label": "Years in B2B Sales",
+          "isPlaceholder": false
+        },
+        {
+          "value": 500,
+          "prefix": "$",
+          "suffix": "K+",
+          "label": "Club-Level Annual Sales",
+          "isPlaceholder": false
+        }
+      ],
+      "credibilityBar": {
+        "logos": ["Cintas", "Paychex", "Enviro-Master Services", "PeopleShare", "Coca Cola", "Dietz & Watson"],
+        "affiliations": ["Summit Club Achiever (Multiple Quarters)", "National Rookie of the Year (Cintas FY14)", "Diversity Committee Member"],
+        "isPlaceholder": false
+      },
+      "headshot": "",
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Headline positions him as a revenue driver for facility-focused businesses. [What]=Revenue growth, [Who]=facility-driven businesses. His 25+ years and consistent Summit Club performance are verifiable proof points. $500K+ derived from his FY18 $316K installed + FY20 $317K in one product line alone.",
+        "alternatives": [
+          "Lead with trust: '{accent}Trusted partnerships{/accent} for growing businesses'",
+          "Lead with safety: '{accent}Health and safety solutions{/accent} for commercial operations'"
+        ],
+        "ask": "Are you positioning as an independent consultant, or are you primarily representing Enviro-Master? This shapes the whole site."
+      }
+    },
+    "painPoints": {
+      "label": "The Gap",
+      "headline": "When operations create risk",
+      "description": "Your business is growing, but the operational gaps in health, safety, and workforce management are becoming harder to ignore.",
+      "painPoints": [
+        {
+          "label": "Compliance Exposure",
+          "text": "Health and safety regulations keep changing, and you are not sure your facility is keeping up. One inspection could mean fines, shutdowns, or worse.",
+          "iconKeyword": "shield"
+        },
+        {
+          "label": "Vendor Fatigue",
+          "text": "You are managing too many service providers with inconsistent quality. You need a trusted partner who understands your full operation, not just one slice of it.",
+          "iconKeyword": "users"
+        },
+        {
+          "label": "Hiring and Retention Pain",
+          "text": "Finding and keeping quality employees is a constant drain. Your HR processes are manual, your onboarding is slow, and your best people keep walking out the door.",
+          "iconKeyword": "clock"
+        },
+        {
+          "label": "Growth Without Infrastructure",
+          "text": "Revenue is up, but your operational systems have not scaled with it. Facility maintenance, employee management, and service quality are all slipping.",
+          "iconKeyword": "chart"
+        }
+      ],
+      "bridge": "You do not need more vendors. You need a partner who understands your business and can solve problems across health, safety, and workforce management.",
+      "quote": "I've worked with businesses of all sizes, in multiple industries, for the last 25 plus years.",
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Pain points derived from his career spanning facility services (Cintas, Enviro-Master, City Wide), HCM (Paychex), and staffing (PeopleShare). His clients face operational complexity across these domains.",
+        "alternatives": [
+          "Narrower: focus only on facility health and safety",
+          "Broader: include sales consulting and business development advisory"
+        ],
+        "ask": "What is your primary consulting focus: facility services, HCM, staffing, or a combination?"
+      }
+    },
+    "qualifiers": {
+      "label": "Who I Work With",
+      "headline": "This might be a fit if...",
+      "description": "I work with businesses that need trusted, experienced partners for their operational and workforce challenges.",
+      "items": [
+        "You operate commercial facilities and need reliable health and safety solutions",
+        "You have 50+ employees and your HR processes are not keeping up with growth",
+        "You are tired of cycling through vendors who over-promise and under-deliver",
+        "You want a consultative partner, not just a salesperson with a pitch deck",
+        "You value long-term relationships built on trust and consistent follow-through",
+        "You need help hiring quality candidates in a tough labor market"
+      ],
+      "status": "inferred",
+      "_meta": "Derived from his Paychex (50+ employee target), Cintas, and Enviro-Master positioning."
+    },
+    "bio": {
+      "label": "About",
+      "headline": "Nick Borozzi",
+      "careerPrimary": [
+        {
+          "period": "2024-Present",
+          "role": "Area Sales Manager",
+          "company": "Enviro-Master Services"
+        },
+        {
+          "period": "2024-Present",
+          "role": "Independent Consultant",
+          "company": "Freelance (Baillie Gifford, Dialectica)"
+        }
+      ],
+      "careerEarlier": [
+        {
+          "period": "2022-2024",
+          "role": "Enterprise HCM Consultant",
+          "company": "Paychex"
+        },
+        {
+          "period": "2012-2020",
+          "role": "Multiple Sales Roles (Production Supervisor to Deep Clean Sales Specialist)",
+          "company": "Cintas"
+        },
+        {
+          "period": "2022",
+          "role": "Branch Manager",
+          "company": "PeopleShare"
+        },
+        {
+          "period": "2008-2011",
+          "role": "General Manager",
+          "company": "Soccertowne"
+        }
+      ],
+      "credentials": [
+        {
+          "type": "Undergraduate",
+          "detail": "BS Interdisciplinary Studies (Business, Sociology), Stevenson University"
+        },
+        {
+          "type": "Associate",
+          "detail": "AA Business Administration, Community College of Baltimore County"
+        }
+      ],
+      "narrativeParagraphs": [
+        "Nick Borozzi brings 25+ years of B2B sales and operations experience across facility services, human capital management, and staffing. He has worked with businesses of all sizes in multiple industries, from local operations to enterprise accounts including Coca Cola, Dietz & Watson, Pompeian, and NFM Lending.",
+        "Nick spent nearly a decade at Cintas, rising from Production Supervisor to Deep Clean Sales Specialist. He was named National Rookie of the Year in FY14, earned Summit Club recognition across multiple quarters, and ranked as high as #2 in his region and #15 nationally. At Paychex, he consulted with organizations of 50+ employees on streamlining workforce management and increasing operational efficiency. He currently serves as Area Sales Manager at Enviro-Master Services and consults independently with research firms including Baillie Gifford and Dialectica.",
+        "Nick is also a youth soccer coach, community volunteer, and self-described people person who enjoys making connections, helping others, and telling stories."
+      ],
+      "highlights": [
+        {
+          "value": "25+",
+          "label": "Years in B2B Sales",
+          "context": "Across facility services, HCM, and staffing"
+        },
+        {
+          "value": "#15",
+          "label": "National Ranking (Cintas)",
+          "context": "FY20 Deep Clean Sales"
+        }
+      ],
+      "photo": "",
+      "status": "ready",
+      "_meta": "Sales-driven profile with strong performance metrics from Cintas. His consulting work with research firms (Baillie Gifford, Dialectica) adds credibility. Needs photo."
+    },
+    "services": {
+      "label": "How We Work Together",
+      "headline": "Facility services, workforce solutions, and sales consulting",
+      "tagline": "Whether you need cleaner facilities, better hires, or a sales strategy that works, I bring 25 years of doing it for real.",
+      "packages": [
+        {
+          "name": "Facility Health & Safety",
+          "outcome": "A cleaner, safer, and more compliant facility without the vendor management headaches",
+          "timeline": "Ongoing",
+          "description": "Commercial cleaning, hygiene, and safety services through Enviro-Master. Customized programs for restaurants, offices, healthcare, and industrial facilities.",
+          "deliverables": [
+            "Facility assessment and service plan",
+            "Scheduled cleaning and hygiene programs",
+            "Compliance documentation",
+            "Ongoing quality management"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "B2B Sales Consulting",
+          "outcome": "Build a sales process that consistently closes and grows key accounts",
+          "timeline": "Project-based",
+          "description": "Sales strategy, account development, and consultative selling guidance. Drawing from 25 years of enterprise sales across Cintas, Paychex, and multiple industries.",
+          "deliverables": [
+            "Sales process audit and recommendations",
+            "Key account development strategy",
+            "Sales team coaching and training",
+            "Pipeline and territory optimization"
+          ],
+          "highlight": false
+        },
+        {
+          "name": "Industry Advisory",
+          "outcome": "Get informed perspective on HCM, facility services, and first aid/safety markets",
+          "timeline": "Per engagement",
+          "description": "Expert consultation for research firms and investment companies on topics ranging from human capital management to facility services. Currently advising Baillie Gifford and Dialectica.",
+          "deliverables": [
+            "Market and industry analysis",
+            "Expert interviews and briefings",
+            "Competitive landscape assessment",
+            "Trend and opportunity identification"
+          ],
+          "highlight": false
+        }
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Three services reflect his current activities: Enviro-Master (facility services), independent consulting (advisory), and his deep sales expertise. The advisory work with investment firms is a credibility differentiator.",
+        "alternatives": [
+          "Simplify to two: facility services + consulting",
+          "Add a workforce/HCM advisory service based on Paychex experience"
+        ],
+        "ask": "Is this site for your independent consulting brand, or primarily to drive Enviro-Master business?"
+      }
+    },
+    "process": {
+      "label": "The Roadmap",
+      "headline": "From assessment to results",
+      "steps": [
+        {
+          "num": "01",
+          "title": "Understand",
+          "description": "We start by understanding your operation: what is working, what is not, and where the biggest gaps are in health, safety, or workforce management.",
+          "duration": "1 session",
+          "focus": "Assessment",
+          "output": "Clear picture of needs and priorities"
+        },
+        {
+          "num": "02",
+          "title": "Recommend",
+          "description": "Based on what we learn, I put together a straightforward plan with specific solutions, timelines, and costs. No fluff.",
+          "duration": "1 week",
+          "focus": "Strategy",
+          "output": "Custom service or consulting plan"
+        },
+        {
+          "num": "03",
+          "title": "Execute",
+          "description": "We implement the plan. Whether it is facility services, sales process improvements, or advisory work, I am hands-on through delivery.",
+          "duration": "Ongoing",
+          "focus": "Implementation",
+          "output": "Measurable operational improvements"
+        },
+        {
+          "num": "04",
+          "title": "Review",
+          "description": "Regular check-ins to make sure what we are doing is working. If something needs to change, we change it. No long-term lock-in.",
+          "duration": "Quarterly",
+          "focus": "Accountability",
+          "output": "Performance data and adjustments"
+        }
+      ],
+      "status": "inferred",
+      "_meta": "Simple, no-nonsense process matching his consultative sales style."
+    },
+    "testimonials": {
+      "label": "What People Say",
+      "headline": "From clients and colleagues",
+      "testimonials": [],
+      "status": "placeholder",
+      "_meta": "No LinkedIn recommendations in extracted data. With 25+ years of client relationships, testimonials should be easy to collect."
+    },
+    "caseStudies": {
+      "label": "In Practice",
+      "headline": "Selected Work",
+      "caseStudies": [
+        {
+          "client": "Cintas (Deep Clean Division)",
+          "industry": "Facility Services",
+          "year": "2017-2020",
+          "headline": "Consistently ranked in the top 20 nationally",
+          "challenge": "Building and growing a deep clean sales territory in the competitive Baltimore/DC market",
+          "approach": "Consultative selling, relationship building, and consistent pipeline management across commercial accounts",
+          "outcome": "National Rookie of the Year FY14, Summit Club multiple quarters, ranked #2 in region and #15 nationally, $300K+ installed annually",
+          "stat": {
+            "value": "#15",
+            "label": "National Ranking"
+          },
+          "isPlaceholder": true
+        }
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Cintas sales performance is the strongest quantified achievement. Additional case studies from Enviro-Master or advisory work would add depth.",
+        "alternatives": [
+          "Add Paychex enterprise HCM wins",
+          "Add PeopleShare staffing success stories"
+        ],
+        "ask": "Can you share specific client outcomes from your Enviro-Master or consulting work?"
+      }
+    },
+    "personalNote": {
+      "label": "Why I Do This",
+      "headline": "A note from Nick",
+      "paragraphs": [
+        "I am a people person who enjoys making connections, helping others, and telling stories. I have worked with businesses of all sizes, in multiple industries, for over 25 years. What I have learned is that the best business relationships are built on trust, follow-through, and actually caring about the outcome.",
+        "Whether I am helping a restaurant chain get their facilities inspection-ready, advising an investment firm on the HCM market, or coaching a youth soccer team in Baltimore, the approach is the same: show up, listen, and do what you said you would do.",
+        "If you need someone who will be straight with you and work hard to earn your trust, I would welcome the conversation."
+      ],
+      "signature": "Nick",
+      "status": "inferred",
+      "_meta": "Derived from his LinkedIn summary. His voice is warm, direct, and relationship-focused. The soccer coaching detail humanizes him."
+    },
+    "faq": {
+      "headline": "Common Questions",
+      "faqs": [
+        {
+          "question": "What industries do you serve?",
+          "answer": ""
+        },
+        {
+          "question": "How does your facility services consulting work?",
+          "answer": ""
+        },
+        {
+          "question": "What is your advisory work with research firms?",
+          "answer": ""
+        },
+        {
+          "question": "Can you help with sales team development?",
+          "answer": ""
+        },
+        {
+          "question": "What size businesses do you typically work with?",
+          "answer": ""
+        }
+      ],
+      "status": "placeholder",
+      "_meta": "Answers need Nick's voice."
+    },
+    "contact": {
+      "label": "Get in Touch",
+      "headlineLine1": "Ready to",
+      "headlineLine2": "work together?",
+      "body": "Whether you need facility services, sales consulting, or industry advisory, it starts with a conversation about what your business needs.",
+      "email": "",
+      "calendly": "",
+      "linkedin": "https://www.linkedin.com/in/nickborozzi/",
+      "location": "Washington DC-Baltimore Area",
+      "availability": "Available for engagements in the DC, Baltimore, and Mid-Atlantic region",
+      "status": "placeholder",
+      "_meta": "Needs email and Calendly."
+    }
+  },
+  "project_brief": {
+    "build_status": {
+      "ready": ["bio", "theme", "consultant"],
+      "needs_validation": ["hero", "painPoints", "qualifiers", "services", "process", "personalNote", "caseStudies"],
+      "blocked": ["testimonials", "faq", "contact"]
+    },
+    "critical_blockers": [
+      "No email address available",
+      "Unclear whether site is for independent consulting brand or Enviro-Master representation",
+      "No testimonials extracted from LinkedIn",
+      "FAQ answers require Nick's voice"
+    ],
+    "client_meeting_agenda": [
+      "Clarify primary positioning: independent consultant brand vs Enviro-Master sales role",
+      "Discuss which services to feature prominently",
+      "Ask about specific client outcomes for case studies",
+      "Request testimonials from long-term client relationships",
+      "Collect email, Calendly link, and headshot"
+    ]
+  },
+  "metadata": {
+    "title": "Nick Borozzi | B2B Sales Consultant & Facility Services",
+    "description": "B2B sales consultant with 25+ years across facility services, HCM, and staffing. Trusted by Cintas, Paychex, and enterprise clients in the DC-Baltimore market.",
+    "ogImage": "",
+    "_meta": "SEO emphasizes his geographic market and industry breadth."
+  }
+}

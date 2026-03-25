@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm run build:*)",
+      "Bash(pnpm add:*)",
+      "Bash(npx tsc:*)",
+      "Bash(gcloud auth login:*)",
+      "Bash(pnpm remove:*)",
+      "mcp__context7__resolve-library-id",
+      "Bash(npx:*)",
+      "WebFetch(domain:docs.cloud.google.com)",
+      "Bash(curl:*)",
+      "Bash(dir /s /b \"c:\\\\Users\\\\anast\\\\Desktop\\\\stefRepos\\\\caldera-nitro\\\\caldera-nitro\\\\app\\\\api\")",
+      "Bash(findstr:*)",
+      "Bash(node:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

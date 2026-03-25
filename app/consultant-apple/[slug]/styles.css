@@ -1,0 +1,277 @@
+/* SF Pro Display Font Family */
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('/fonts/SFPRODISPLAYREGULAR.OTF') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('/fonts/SFPRODISPLAYMEDIUM.OTF') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('/fonts/SFPRODISPLAYBOLD.OTF') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Apple Design Tokens */
+:root {
+  /* Light theme */
+  --apple-bg-primary: #ffffff;
+  --apple-bg-secondary: #f5f5f7;
+  --apple-bg-tertiary: #fbfbfd;
+  
+  /* Dark theme */
+  --apple-bg-dark: #000000;
+  --apple-bg-dark-elevated: #1d1d1f;
+  --apple-bg-dark-secondary: #161617;
+  
+  /* Text - Light */
+  --apple-text-primary: #1d1d1f;
+  --apple-text-secondary: #86868b;
+  --apple-text-tertiary: #6e6e73;
+  
+  /* Text - Dark */
+  --apple-text-primary-dark: #f5f5f7;
+  --apple-text-secondary-dark: #a1a1a6;
+  --apple-text-tertiary-dark: #86868b;
+  
+  /* Accent */
+  --apple-blue: #0071e3;
+  --apple-blue-hover: #0077ed;
+  --apple-blue-dark: #2997ff;
+  
+  /* Typography Scale - Apple uses these exact sizes */
+  --text-hero: clamp(80px, 12vw, 140px);
+  --text-display: clamp(56px, 8vw, 96px);
+  --text-headline: clamp(40px, 5vw, 64px);
+  --text-title: clamp(28px, 3.5vw, 48px);
+  --text-body-large: clamp(19px, 2vw, 24px);
+  --text-body: 17px;
+  --text-caption: 14px;
+  --text-eyebrow: 12px;
+  
+  /* Letter spacing - Apple's tight tracking */
+  --tracking-tight: -0.022em;
+  --tracking-tighter: -0.032em;
+  --tracking-hero: -0.045em;
+}
+
+/* Base styles */
+.apple-template {
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Apple Typography Classes */
+.apple-hero-text {
+  font-size: var(--text-hero);
+  font-weight: 700;
+  letter-spacing: var(--tracking-hero);
+  line-height: 1.0;
+}
+
+.apple-display {
+  font-size: var(--text-display);
+  font-weight: 700;
+  letter-spacing: var(--tracking-tighter);
+  line-height: 1.05;
+}
+
+.apple-headline {
+  font-size: var(--text-headline);
+  font-weight: 600;
+  letter-spacing: var(--tracking-tight);
+  line-height: 1.1;
+}
+
+.apple-title {
+  font-size: var(--text-title);
+  font-weight: 600;
+  letter-spacing: var(--tracking-tight);
+  line-height: 1.15;
+}
+
+.apple-body-large {
+  font-size: var(--text-body-large);
+  font-weight: 400;
+  letter-spacing: 0.007em;
+  line-height: 1.5;
+}
+
+.apple-body {
+  font-size: var(--text-body);
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  line-height: 1.47;
+}
+
+.apple-eyebrow {
+  font-size: var(--text-eyebrow);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.33;
+}
+
+/* Apple Button Styles */
+.apple-button-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  border-radius: 980px;
+  background: var(--apple-blue);
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+  cursor: pointer;
+  border: none;
+}
+
+.apple-button-primary:hover {
+  background: var(--apple-blue-hover);
+  transform: scale(1.02);
+}
+
+.apple-button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  border-radius: 980px;
+  background: transparent;
+  color: var(--apple-blue);
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+  cursor: pointer;
+  border: none;
+}
+
+.apple-button-secondary:hover {
+  text-decoration: underline;
+}
+
+/* Dark section button */
+.apple-button-primary-dark {
+  background: white;
+  color: black;
+}
+
+.apple-button-primary-dark:hover {
+  background: #f5f5f7;
+}
+
+/* Apple Link Style */
+.apple-link {
+  color: var(--apple-blue);
+  font-size: 17px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.apple-link:hover {
+  text-decoration: underline;
+}
+
+.apple-link-dark {
+  color: var(--apple-blue-dark);
+}
+
+/* Bento Grid */
+.apple-bento-grid {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .apple-bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .apple-bento-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.apple-bento-card {
+  background: var(--apple-bg-secondary);
+  border-radius: 28px;
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.apple-bento-card:hover {
+  transform: scale(1.01);
+}
+
+.apple-bento-card-dark {
+  background: var(--apple-bg-dark-elevated);
+}
+
+/* Image treatments */
+.apple-image-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.apple-image-gradient {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+/* Scroll animations */
+@keyframes apple-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.apple-animate-in {
+  animation: apple-fade-up 0.8s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+/* Selection */
+.apple-template ::selection {
+  background: rgba(0, 113, 227, 0.2);
+  color: inherit;
+}
+
+/* Vertical writing mode for scroll indicator */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+

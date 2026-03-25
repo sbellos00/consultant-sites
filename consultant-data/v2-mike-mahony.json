@@ -1,0 +1,399 @@
+{
+  "site_config": {
+    "theme": {
+      "accentColor": "#059669",
+      "fonts": {
+        "serif": "Crimson Pro",
+        "sans": "Space Grotesk"
+      },
+      "_meta": "Green for revenue/growth. Space Grotesk is technical and modern, fitting his CTO/NetSuite positioning."
+    },
+    "consultant": {
+      "name": "Mike Mahony",
+      "role": "Fractional CTO & NetSuite Reporting Specialist",
+      "tagline": "Fixing reporting chaos and eliminating approval bottlenecks for $5-$20M operators.",
+      "email": "",
+      "location": "North Las Vegas, Nevada",
+      "linkedin": "https://www.linkedin.com/in/michaeljmahony/",
+      "calendly": "",
+      "_meta": "Email and Calendly need client input. GetYourVirtualCTO.com could be linked."
+    },
+    "hero": {
+      "headline": "{accent}Reporting clarity{/accent} for mid-market operators",
+      "subtext": "I help $5-$20M operators fix NetSuite reporting chaos and build autonomous teams that execute without constant escalation.",
+      "ctaText": "Let's Talk",
+      "stats": [
+        {
+          "value": 20,
+          "prefix": "",
+          "suffix": "+",
+          "label": "Years as CTO",
+          "isPlaceholder": false
+        },
+        {
+          "value": 40,
+          "prefix": "$",
+          "suffix": "M",
+          "label": "Revenue Growth Driven (ROTR)",
+          "isPlaceholder": false
+        },
+        {
+          "value": 21,
+          "prefix": "",
+          "suffix": "-Day",
+          "label": "Reporting Clarity Sprint",
+          "isPlaceholder": false
+        }
+      ],
+      "credibilityBar": {
+        "logos": ["GrubHub (Restaurants on the Run)", "Shopify", "Stripe", "NetSuite"],
+        "affiliations": ["Fractional CTO", "DCAT Method Creator", "NetSuite SuiteScript Expert"],
+        "isPlaceholder": false
+      },
+      "headshot": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310661/consultants/mike-mahony.jpg",
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Headline matches his LinkedIn positioning exactly: reporting clarity for operators. [What]=Reporting clarity, [Who]=mid-market operators. His $4M-to-$40M revenue story at ROTR (acquired by GrubHub for $85M) is the strongest proof point.",
+        "alternatives": [
+          "Lead with team building: '{accent}Autonomous teams{/accent} for tech-driven operators'",
+          "Lead with both: '{accent}Clear numbers, autonomous teams{/accent} for operators'"
+        ],
+        "ask": "Do you want to lead with NetSuite reporting or the DCAT leadership method? They serve different buyers."
+      }
+    },
+    "painPoints": {
+      "label": "The Gap",
+      "headline": "When the numbers do not agree",
+      "description": "You built the business. But now your reporting is a mess and your team cannot move without you.",
+      "painPoints": [
+        {
+          "label": "Metric Disputes",
+          "text": "Executives are arguing about numbers in Slack. Margin shifts depending on who runs the report. Nobody trusts the dashboards because nobody agreed on what the numbers mean.",
+          "iconKeyword": "chart"
+        },
+        {
+          "label": "Bottleneck Leadership",
+          "text": "Every decision routes through you. Your team waits for approvals instead of executing. You are the single point of failure and it is burning you out.",
+          "iconKeyword": "clock"
+        },
+        {
+          "label": "Dashboard Theater",
+          "text": "You have dashboards, but they exist for show. The data is stale, the definitions are inconsistent, and nobody uses them to actually make decisions.",
+          "iconKeyword": "target"
+        },
+        {
+          "label": "Scaling Without Systems",
+          "text": "The processes that worked at $2M are breaking at $10M. You need systems that scale, but you do not have the time or the senior tech leadership to build them.",
+          "iconKeyword": "users"
+        }
+      ],
+      "bridge": "The root issue is always the same: unclear decision ownership. Fix that, and the reporting chaos and team chaos resolve together.",
+      "quote": "Whether it is reporting chaos or team chaos, the root issue is the same: unclear decision ownership.",
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Pain points pulled nearly verbatim from his LinkedIn summary. He describes these exact scenarios: metric disputes, dashboards nobody trusts, firefighter mode, approval bottlenecks.",
+        "alternatives": [
+          "More technical: focus on SuiteScript debt, integration failures, ERP migration pain",
+          "More leadership: focus on CTO burnout, team turnover, remote team dysfunction"
+        ],
+        "ask": "Are your ideal clients more often struggling with reporting/data problems or team/leadership bottlenecks?"
+      }
+    },
+    "qualifiers": {
+      "label": "Who I Work With",
+      "headline": "This might be a fit if...",
+      "description": "I work with operators and technology leaders in the $5-$20M range who are done guessing and ready for clarity.",
+      "items": [
+        "You are a CFO or operator tired of metric disputes and inconsistent reports",
+        "You are a CTO stuck as the approval layer for everything your team does",
+        "You run on NetSuite but your reporting does not reflect reality",
+        "You need a senior technology leader without the full-time overhead",
+        "You want your team to execute autonomously, not wait for permission",
+        "You are a founder who wants clarity and growth without burning out"
+      ],
+      "status": "inferred",
+      "_meta": "Pulled directly from his LinkedIn CTAs. These are his exact qualifying criteria."
+    },
+    "bio": {
+      "label": "About",
+      "headline": "Mike Mahony",
+      "careerPrimary": [
+        {
+          "period": "2020-Present",
+          "role": "Founder & Executive Leadership Coach",
+          "company": "Top Tier Coaching Services"
+        },
+        {
+          "period": "2008-Present",
+          "role": "Founder & Fractional CTO",
+          "company": "Your Virtual CTO"
+        },
+        {
+          "period": "2023-Present",
+          "role": "Founder & Host",
+          "company": "Gaining the Technology Leadership Edge"
+        }
+      ],
+      "careerEarlier": [
+        {
+          "period": "2001-2009",
+          "role": "Director of Technology Solutions",
+          "company": "Restaurants on the Run (acquired by GrubHub for $85M)"
+        }
+      ],
+      "credentials": [
+        {
+          "type": "Education",
+          "detail": "Business Administration, Santa Monica College"
+        },
+        {
+          "type": "Method",
+          "detail": "Creator, The Decentralized A-Team Method (DCAT)"
+        },
+        {
+          "type": "Expertise",
+          "detail": "NetSuite, SuiteScript, Celigo, Shopify, Stripe, AWS"
+        }
+      ],
+      "narrativeParagraphs": [
+        "Mike Mahony is a fractional CTO, executive coach, and NetSuite reporting specialist with 20+ years of technology leadership experience. He created The Decentralized A-Team Method (DCAT), a leadership system designed to eliminate approval bottlenecks and build autonomous teams that execute without constant escalation.",
+        "Before launching his coaching and consulting practice, Mike served as Director of Technology Solutions at Restaurants on the Run, where his technology strategy drove revenue growth from $4 million to $40 million annually with a 7x increase in profit. The company was acquired by GrubHub for $85 million. He has since served as fractional CTO for startups and established businesses, building SuiteScript solutions, integrating NetSuite with platforms like Shopify and Stripe, and advising 7- and 8-figure companies on scaling their tech stack.",
+        "Mike also hosts Gaining the Technology Leadership Edge, a show where he has interviewed 100+ executives from SaaS, cybersecurity, fintech, and enterprise tech. He went from 105-hour weeks and near-divorce to a 40-hour workweek with zero turnover and no missed deadlines. That crisis forced him to rebuild everything, and now he brings that hard-won clarity to the leaders he coaches."
+      ],
+      "highlights": [
+        {
+          "value": "$4M to $40M",
+          "label": "Revenue Growth",
+          "context": "As Director of Technology at ROTR (acquired by GrubHub)"
+        },
+        {
+          "value": "100+",
+          "label": "Execs Interviewed",
+          "context": "On Gaining the Technology Leadership Edge"
+        },
+        {
+          "value": "10K+",
+          "label": "Subscribers",
+          "context": "Across YouTube, LinkedIn, and podcast platforms"
+        }
+      ],
+      "photo": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310661/consultants/mike-mahony.jpg",
+      "status": "ready",
+      "_meta": "Strong profile with concrete revenue metrics and a compelling personal story. ROTR/GrubHub acquisition is a powerful credibility anchor."
+    },
+    "services": {
+      "label": "How We Work Together",
+      "headline": "Two lanes: fix your numbers or free your time",
+      "tagline": "Whether the chaos is in your reports or your calendar, the fix starts with decision ownership.",
+      "packages": [
+        {
+          "name": "NetSuite Reporting Clarity Sprint",
+          "outcome": "Lock your KPI definitions, build 3 exec-ready dashboards, and stop the metric disputes in 21 days",
+          "timeline": "21 Days",
+          "description": "A focused sprint to fix reporting chaos inside NetSuite. We lock KPI definitions, build dashboards executives actually trust, and eliminate the noise so your team can make decisions with confidence.",
+          "deliverables": [
+            "KPI definition alignment across stakeholders",
+            "3 exec-ready NetSuite dashboards",
+            "Reporting ownership framework",
+            "Documentation and handoff"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "Fractional CTO",
+          "outcome": "Get senior technology leadership and strategic direction without full-time overhead",
+          "timeline": "Ongoing",
+          "description": "On-demand CTO services for $5-$20M operators. Technology strategy, team management, architecture decisions, and vendor oversight from someone who has scaled companies from startup to acquisition.",
+          "deliverables": [
+            "Technology strategy and roadmap",
+            "Team hiring, management, and mentoring",
+            "Architecture and integration oversight",
+            "Weekly status reporting to leadership"
+          ],
+          "highlight": false
+        },
+        {
+          "name": "DCAT Executive Coaching",
+          "outcome": "Break free from firefighter mode and build a team that executes without you as the bottleneck",
+          "timeline": "3-6 Months",
+          "description": "One-on-one coaching using The Decentralized A-Team Method. Built for CTOs, founders, and technology leaders who are stuck as the approval layer and want to build autonomous, high-performing teams.",
+          "deliverables": [
+            "1:1 coaching sessions (weekly/biweekly)",
+            "DCAT framework implementation",
+            "Team autonomy assessment and plan",
+            "Accountability and progress tracking"
+          ],
+          "highlight": false
+        }
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "Three services map to his two stated lanes plus his core coaching offer. The 21-day sprint is his most specific and differentiated offer. DCAT coaching and fractional CTO are his ongoing engagement models.",
+        "alternatives": [
+          "Combine fractional CTO and DCAT into one package",
+          "Add a podcast launch consulting service (he does this through Yogi's Podcast Network)"
+        ],
+        "ask": "Is the 21-day sprint a fixed-price offer? What does pricing look like for each lane?"
+      }
+    },
+    "process": {
+      "label": "The Roadmap",
+      "headline": "From chaos to clarity",
+      "steps": [
+        {
+          "num": "01",
+          "title": "Diagnose",
+          "description": "We map the current state: what reports exist, who owns them, where the definitions conflict, and what decisions are bottlenecked through you.",
+          "duration": "1-3 days",
+          "focus": "Assessment",
+          "output": "Clarity on the root causes"
+        },
+        {
+          "num": "02",
+          "title": "Align",
+          "description": "We get stakeholders in a room and agree on what the numbers mean. No more margin debates. No more conflicting reports.",
+          "duration": "1-2 sessions",
+          "focus": "Definition clarity",
+          "output": "Locked KPI definitions and ownership"
+        },
+        {
+          "num": "03",
+          "title": "Build",
+          "description": "We build the dashboards, systems, or team structures that make the new clarity operational. Real tools, not slide decks.",
+          "duration": "1-3 weeks",
+          "focus": "Implementation",
+          "output": "Exec-ready dashboards or autonomous team systems"
+        },
+        {
+          "num": "04",
+          "title": "Transfer",
+          "description": "We document everything and hand off ownership to your team. The goal is not dependency on me, it is clarity that sustains itself.",
+          "duration": "1 week",
+          "focus": "Handoff",
+          "output": "Self-sustaining systems and documentation"
+        }
+      ],
+      "status": "inferred",
+      "_meta": "Process reflects his 21-day sprint model. Short, focused, outcome-oriented. No fluff."
+    },
+    "testimonials": {
+      "label": "What People Say",
+      "headline": "From operators and tech leaders",
+      "testimonials": [],
+      "status": "placeholder",
+      "_meta": "No LinkedIn recommendations in extracted data. Tony Camarata of Immedia Creative is quoted in his profile and could be a testimonial source."
+    },
+    "caseStudies": {
+      "label": "In Practice",
+      "headline": "Selected Work",
+      "caseStudies": [
+        {
+          "client": "Restaurants on the Run",
+          "industry": "Food Delivery / Technology",
+          "year": "2001-2009",
+          "headline": "Technology strategy that drove $4M to $40M revenue growth",
+          "challenge": "Scaling a food delivery operation from local to national with technology as the growth engine",
+          "approach": "Built technology infrastructure, software architecture, marketing strategy, and team management processes as Director of Technology Solutions and Executive Team member",
+          "outcome": "Revenue grew from $4M to $40M annually, 7x profit growth, company acquired by GrubHub for $85M",
+          "stat": {
+            "value": "$85M",
+            "label": "Acquisition by GrubHub"
+          },
+          "isPlaceholder": false
+        }
+      ],
+      "status": "inferred",
+      "_meta": {
+        "rationale": "ROTR case study is real and verifiable. Additional case studies from fractional CTO or coaching work would strengthen this section.",
+        "alternatives": [
+          "Add a NetSuite sprint case study showing before/after reporting clarity",
+          "Add a coaching case study showing a CTO freed from firefighter mode"
+        ],
+        "ask": "Can you share a specific NetSuite sprint or DCAT coaching success story with metrics?"
+      }
+    },
+    "personalNote": {
+      "label": "Why I Do This",
+      "headline": "A note from Mike",
+      "paragraphs": [
+        "I went from 105-hour weeks and near-divorce to a 40-hour workweek, zero turnover, and no missed deadlines. That crisis forced me to rebuild everything: my leadership style, my team, and my systems.",
+        "Now I operate in two lanes. I help operators fix reporting chaos inside NetSuite, and I help technology leaders escape firefighter mode. Because whether it is reporting chaos or team chaos, the root issue is the same: unclear decision ownership.",
+        "If you are a CFO tired of metric disputes, a CTO stuck as the approval layer, or a founder who wants clarity without burnout, I have been exactly where you are. And I built the systems to get out."
+      ],
+      "signature": "Mike",
+      "status": "inferred",
+      "_meta": "Derived from his LinkedIn summary. The 105-hour-week-to-40-hour transformation story is compelling and authentic. His voice is direct and no-nonsense."
+    },
+    "faq": {
+      "headline": "Common Questions",
+      "faqs": [
+        {
+          "question": "What happens during the 21-day Reporting Clarity Sprint?",
+          "answer": ""
+        },
+        {
+          "question": "What is The Decentralized A-Team Method (DCAT)?",
+          "answer": ""
+        },
+        {
+          "question": "Do I need to be on NetSuite to work with you?",
+          "answer": ""
+        },
+        {
+          "question": "What size companies do you work with?",
+          "answer": ""
+        },
+        {
+          "question": "How is a fractional CTO different from a consultant?",
+          "answer": ""
+        },
+        {
+          "question": "Can you help with NetSuite integrations as well as reporting?",
+          "answer": ""
+        }
+      ],
+      "status": "placeholder",
+      "_meta": "Questions reflect his dual positioning. Answers need Mike's voice."
+    },
+    "contact": {
+      "label": "Get in Touch",
+      "headlineLine1": "Ready for",
+      "headlineLine2": "clarity?",
+      "body": "DM me DASHBOARD for exec-ready NetSuite reporting. DM me FIREFIGHTER if you are stuck in approval mode. Or just reach out and we will figure out the right starting point.",
+      "email": "",
+      "calendly": "",
+      "linkedin": "https://www.linkedin.com/in/michaeljmahony/",
+      "location": "North Las Vegas, Nevada",
+      "availability": "Available for remote and in-person engagements",
+      "status": "placeholder",
+      "_meta": "Needs email. GetYourVirtualCTO.com/StrategySession could be the CTA link."
+    }
+  },
+  "project_brief": {
+    "build_status": {
+      "ready": ["bio", "theme", "consultant", "caseStudies"],
+      "needs_validation": ["hero", "painPoints", "qualifiers", "services", "process", "personalNote"],
+      "blocked": ["testimonials", "faq", "contact"]
+    },
+    "critical_blockers": [
+      "No email address available",
+      "No testimonials extracted from LinkedIn",
+      "FAQ answers require Mike's voice",
+      "Needs headshot photo"
+    ],
+    "client_meeting_agenda": [
+      "Confirm positioning: lead with NetSuite reporting or DCAT leadership coaching?",
+      "Discuss the 21-day sprint pricing and packaging",
+      "Ask about specific NetSuite sprint results for case studies",
+      "Clarify if GetYourVirtualCTO.com is still active and should be linked",
+      "Request testimonials (Tony Camarata quote from profile could be one)",
+      "Collect email, Calendly link, and headshot"
+    ]
+  },
+  "metadata": {
+    "title": "Mike Mahony | Fractional CTO & NetSuite Reporting Clarity",
+    "description": "Fractional CTO and NetSuite reporting specialist for $5-$20M operators. Creator of the DCAT Method. Former tech director at Restaurants on the Run (acquired by GrubHub for $85M).",
+    "ogImage": "https://res.cloudinary.com/dxg4uslo6/image/upload/v1774310661/consultants/mike-mahony.jpg",
+    "_meta": "SEO leans into NetSuite niche and the GrubHub acquisition proof point."
+  }
+}

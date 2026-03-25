@@ -1,0 +1,1 @@
+export { ConsultantTemplatePlayful } from "./ConsultantTemplatePlayful";
