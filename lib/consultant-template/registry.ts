@@ -28,15 +28,30 @@ const LOCAL_DATA_DIR = path.resolve(process.cwd(), "consultant-data");
  * Unwrap v2 JSON format: extracts site_config as the flat data and merges root-level metadata.
  * V2 files have { site_config: { theme, consultant, hero, ... }, project_brief: {...}, metadata: {...} }
  */
+/**
+ * Recursively remove all _meta keys from an object so templates never see them.
+ */
+function stripMeta(obj: unknown): unknown {
+  if (Array.isArray(obj)) return obj.map(stripMeta);
+  if (obj && typeof obj === "object") {
+    const out: Record<string, unknown> = {};
+    for (const [k, v] of Object.entries(obj as Record<string, unknown>)) {
+      if (k === "_meta") continue;
+      out[k] = stripMeta(v);
+    }
+    return out;
+  }
+  return obj;
+}
+
 function unwrapV2Json(parsed: Record<string, unknown>): ConsultantTemplateData {
   const siteConfig = parsed.site_config as Record<string, unknown>;
   const rootMetadata = parsed.metadata as Record<string, unknown> | undefined;
-  // Merge: site_config sections + root-level metadata (root metadata takes precedence if both exist)
   const data = { ...siteConfig } as Record<string, unknown>;
   if (rootMetadata) {
     data.metadata = rootMetadata;
   }
-  return data as unknown as ConsultantTemplateData;
+  return stripMeta(data) as ConsultantTemplateData;
 }
 
 /**
